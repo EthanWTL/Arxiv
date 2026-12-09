@@ -1,32 +1,177 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-08",
-  "generator": "本次 Codex 对话样例 · 摘要初评与作者单位核实",
+  "generated_at": "2026-12-09T00:37:37.453541+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
   "source_count": 299,
-  "reviewed_candidates": null,
+  "reviewed_candidates": 30,
   "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-07.json",
-  "coverage_note": "取仓库最近三个非空归档日：2026-11-30、12-01、12-07，并非连续三天；本样例已核实入榜作者单位，阅读建议主要依据摘要，尚未逐篇精读正文。",
-  "usage": [],
-  "summary": "6 篇已核实有大厂参与：Adobe、腾讯、快手、NVIDIA、NAVER 和京东。先读前五，分别覆盖可控 4D 视频、世界记忆数据、视频动作模型、运动规划及可编程驾驶世界。",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21602,
+        "input_tokens_details": {
+          "cache_write_tokens": 21599,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21599
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 798,
+        "output_tokens_details": {
+          "reasoning_tokens": 145
+        },
+        "total_tokens": 22400
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21898,
+        "input_tokens_details": {
+          "cache_write_tokens": 21895,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21895
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 778,
+        "output_tokens_details": {
+          "reasoning_tokens": 104
+        },
+        "total_tokens": 22676
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21059,
+        "input_tokens_details": {
+          "cache_write_tokens": 21056,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21056
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 804,
+        "output_tokens_details": {
+          "reasoning_tokens": 105
+        },
+        "total_tokens": 21863
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21503,
+        "input_tokens_details": {
+          "cache_write_tokens": 21500,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21500
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 859,
+        "output_tokens_details": {
+          "reasoning_tokens": 113
+        },
+        "total_tokens": 22362
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20699,
+        "input_tokens_details": {
+          "cache_write_tokens": 20696,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20696
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 841,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 21540
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 90128,
+        "input_tokens_details": {
+          "cache_write_tokens": 18522,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18522
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 5956,
+        "output_tokens_details": {
+          "reasoning_tokens": 2064
+        },
+        "total_tokens": 96084
+      }
+    }
+  ],
+  "summary": "2026年12月9日阅读榜：从所给候选中按不带版本号的 arXiv ID 去重，推荐10篇，其中5篇精读。优先选入方向匹配、且作者单位已核实有清单内公司参与的论文；机构字段只标明已核实的公司参与方，不代表全体作者的归属。精读覆盖相机闭环控制、4D合成、长程场景记忆、机器人动作表示和显式运动规划。入榜论文均核对了正文的方法与实验；v2均标注为版本更新，不把更新视为新增重大结果。",
   "papers": [
+    {
+      "id": "2612.07976v2",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "geometry-3d4d",
+        "data-evaluation"
+      ],
+      "organization": "Microsoft",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.07976v2",
+      "affiliation_quote": "Microsoft, United Kingdom",
+      "contribution": "Re-Aim在每个生成片段结束后从画面估计相机位姿，修正下一段的控制指令，并在线估计运动增益以补偿过冲，无需重训生成器。作者用独立位姿估计和实拍参考视图验证，报告八个受测模型的位置误差均下降。 ([arxiv.org](https://arxiv.org/html/2612.07976v2))",
+      "why_read": "能学到如何为冻结的视频世界模型加一层反馈控制，也能看清为什么事后拟合轨迹尺度会掩盖指令执行误差。12月4日首发，12月7日更新至v2；未判定修订是否新增重要结果。",
+      "limitation": "需要模型能在片段边界接受更新后的相机指令，也依赖生成画面足以支持可靠的位姿估计；位置误差下降不等于所有画质或一致性指标都改善。 ([arxiv.org](https://arxiv.org/html/2612.07976v2))",
+      "read_focus": "先读§3.2–3.4的尺度恢复、回归路径和增益补偿；再对读§4.2–4.5与表1，区分位置、旋转和参考视图误差。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.07976v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.07976v2",
+      "published": "2026-12-04T18:59:07Z",
+      "updated": "2026-12-07T12:56:17Z",
+      "is_update": true,
+      "priority_companies": [
+        "Microsoft"
+      ]
+    },
     {
       "id": "2612.11686v1",
       "topics": [
         "video-generation",
         "geometry-3d4d"
       ],
-      "organization": "Adobe / Johns Hopkins",
+      "organization": "Adobe",
       "organization_kind": "company",
       "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.11686v1",
-      "affiliation_quote": "Adobe; Johns Hopkins University",
-      "contribution": "把参考外观和 4D 运动的对应关系显式编码为 RGB/XYZ 条件，用同一模型做多种组合和编辑任务。",
-      "why_read": "大厂通用可控视频路线，重点是身份与运动绑定；可与腾讯 Ref-Renderer 对照阅读。",
-      "limitation": "需检查重建和运动 handle 的适用范围，以及单目重建错误对控制的影响。",
-      "read_focus": "RGB/XYZ 对应、跨时间重投影、分阶段推理和任务消融。",
+      "affiliation_source": "https://worldbind.github.io/",
+      "affiliation_quote": "Adobe",
+      "contribution": "WorldBind用配对的RGB与XYZ条件，把参考外观和引导视频中的表面显式对应起来；训练时从单目视频做跨时间重投影，减少模型直接复制目标画面的捷径。作者报告，同一检查点可执行六类任务，并在相机重定向和运动编辑上超过所比较的专用方法。 ([arxiv.org](https://arxiv.org/html/2612.11686v1))",
+      "why_read": "能学到如何把参考身份、物体运动和相机运动放进同一套可编辑的空间表示，以及怎样用训练输入的构造迫使模型学习对应关系。",
+      "limitation": "效果受重建几何质量和生成器补全能力限制；不能把多任务共用一个检查点理解为对任意场景都能精确控制。 ([arxiv.org](https://arxiv.org/html/2612.11686v1))",
+      "read_focus": "优先读§3.1–3.3的RGB/XYZ表示、跨时间重投影和两阶段推理，再读§4.3的表示与训练消融。",
       "deep_read": true,
-      "evidence_level": "abstract",
-      "rank": 1,
+      "evidence_level": "body",
+      "rank": 2,
       "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
       "abstract_url": "https://arxiv.org/abs/2612.11686v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11686v1",
@@ -41,22 +186,22 @@
       "id": "2612.11702v1",
       "topics": [
         "world-model",
-        "interactive-streaming",
-        "data-evaluation",
-        "geometry-3d4d"
+        "video-generation",
+        "geometry-3d4d",
+        "data-evaluation"
       ],
-      "organization": "腾讯 ARC Lab / 清华等",
+      "organization": "Tencent",
       "organization_kind": "company",
       "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.11702v1",
-      "affiliation_quote": "ARC Lab, Tencent IEG; Tsinghua University; Shanghai Jiao Tong University",
-      "contribution": "构建多模态、多精度 proxy 条件数据及重访评测，并用几何引导历史检索增强外观记忆。",
-      "why_read": "适合把握腾讯在交互世界的数据与持久记忆路线，数据设计和评测协议都值得细看。",
-      "limitation": "数据主要来自合成游戏场景；需核对真实场景泛化和不同模型使用的输入是否一致。",
-      "read_focus": "数据引擎、proxy 精度、memory tracing 与重访一致性协议。",
+      "affiliation_source": "https://luocfprime.github.io/WorldRender/",
+      "affiliation_quote": "ARC Lab, Tencent IEG",
+      "contribution": "WorldRender把多档细节的场景代理、RGB视频与对齐的几何缓冲配成训练数据，并用代理几何检索历史视图作为生成参考。正文把原位重访和跨视角重访分开评测，并用同权重、关闭记忆的对照检验检索贡献。 ([arxiv.org](https://arxiv.org/html/2612.11702v1))",
+      "why_read": "能学到怎样围绕长程记忆设计数据、检索和评测，并区分两类失败：镜头根本没回到原处，或回到了却把先前的场景细节重新生成了一遍。",
+      "limitation": "重访评测基于合成代理场景，最长间隔分组只有6个事件；该结果不能直接外推到真实开放环境或更长时间跨度。 ([arxiv.org](https://arxiv.org/html/2612.11702v1))",
+      "read_focus": "读§3的数据引擎、§4的历史视图检索、§5–6的两种重访协议和去记忆对照；有余力再看附录E。",
       "deep_read": true,
-      "evidence_level": "abstract",
-      "rank": 2,
+      "evidence_level": "body",
+      "rank": 3,
       "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
       "abstract_url": "https://arxiv.org/abs/2612.11702v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
@@ -71,21 +216,22 @@
       "id": "2612.11656v1",
       "topics": [
         "world-model",
+        "action-planning",
         "video-generation",
-        "action-planning"
+        "geometry-3d4d"
       ],
-      "organization": "快手 KlingAI / HKUST",
+      "organization": "Kuaishou / Kling",
       "organization_kind": "company",
       "affiliation_verified": true,
       "affiliation_source": "https://arxiv.org/html/2612.11656v1",
-      "affiliation_quote": "KlingAI Research; The Hong Kong University of Science and Technology",
-      "contribution": "把机器人动作表示为紧凑、相机解耦的视频，使策略、动作条件预测和逆动态共享视频框架。",
-      "why_read": "直接对应大厂 video model 向具身 world/action model 扩展，值得看统一表示能解决什么。",
-      "limitation": "需核对不同任务是否真正共享参数和配置，以及闭环延迟、相机变化和真实机器人结果。",
-      "read_focus": "动作视频表示、统一任务接口、闭环控制与泛化实验。",
+      "affiliation_quote": "KlingAI Research",
+      "contribution": "UniWAVE把动作编码成以机器人为中心、与观察相机解耦的视频，并将动作、RGB和点图的潜变量交错输入共享骨干，在同一架构下处理策略生成、动作条件预测和逆动力学。正文给出了仿真对照和四项真机操作实验。 ([arxiv.org](https://arxiv.org/html/2612.11656v1))",
+      "why_read": "能具体看懂视频模型如何输出可解码的机器人动作，以及共享表示如何连接未来观测预测与闭环控制。",
+      "limitation": "真机实验集中在一个平台的四项操作任务；动作图像仍有空间冗余，不能据此断言对其他机器人形态或更严苛的实时控制要求同样有效。 ([arxiv.org](https://arxiv.org/html/2612.11656v1))",
+      "read_focus": "先读§3.2的动作编解码，再读§3.4的模态交错与稀疏记忆，最后看§4.4–4.5的分布外动作和真机对照。",
       "deep_read": true,
-      "evidence_level": "abstract",
-      "rank": 3,
+      "evidence_level": "body",
+      "rank": 4,
       "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
       "abstract_url": "https://arxiv.org/abs/2612.11656v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11656v1",
@@ -100,20 +246,21 @@
       "id": "2612.10531v1",
       "topics": [
         "video-generation",
-        "action-planning"
+        "action-planning",
+        "data-evaluation"
       ],
-      "organization": "NVIDIA / 南京大学 / Princeton 等",
+      "organization": "NVIDIA",
       "organization_kind": "company",
       "affiliation_verified": true,
       "affiliation_source": "https://arxiv.org/html/2612.10531v1",
-      "affiliation_quote": "NVIDIA; Nanjing University; Princeton University; UC San Diego",
-      "contribution": "先为首帧对象预测独立于相机的运动计划，再训练视频生成器跟随该计划。",
-      "why_read": "给出显式决定谁移动、往哪里移动的通用 I2V 设计；可对照直接端到端生成。",
-      "limitation": "物理指标只是验证的一部分；需同时看开放提示、相机解耦和运动计划预测错误。",
-      "read_focus": "运动计划表示、三阶段训练、对象与相机运动的分离。",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "MoPlan先在去除相机运动的首帧坐标系中规划物体位移，再用实测计划微调图生视频模型，最后用轨迹奖励适应推理时有误差的预测计划。作者报告，在同一PisaBench生成协议下，半程下落时间中位数从1.60秒降至0.28秒。 ([arxiv.org](https://arxiv.org/html/2612.10531v1))",
+      "why_read": "能学到如何把‘哪个物体该动、该怎么动’变成可独立检验的中间变量，并用消融区分计划预测正确和生成器真正遵循计划。",
+      "limitation": "MoPlan仅在Wan2.2-I2V-A14B上实现，分辨率为448×256，计划最长4秒；物体下落指标的改善不代表模型掌握了通用物理。 ([arxiv.org](https://arxiv.org/html/2612.10531v1))",
+      "read_focus": "优先读§3的失败诊断、§4的三阶段训练和§5.5的计划消融，再对照附录A的测量与实现边界。",
       "deep_read": true,
-      "evidence_level": "abstract",
-      "rank": 4,
+      "evidence_level": "body",
+      "rank": 5,
       "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
       "abstract_url": "https://arxiv.org/abs/2612.10531v1",
       "pdf_url": "https://arxiv.org/pdf/2612.10531v1",
@@ -129,20 +276,21 @@
       "topics": [
         "world-model",
         "video-generation",
-        "interactive-streaming"
+        "action-planning",
+        "data-evaluation"
       ],
-      "organization": "NAVER AI Lab / KAIST 等",
+      "organization": "NAVER",
       "organization_kind": "company",
       "affiliation_verified": true,
       "affiliation_source": "https://arxiv.org/html/2612.11222v1",
-      "affiliation_quote": "NAVER AI Lab; KAIST AI; SNU AIIS",
-      "contribution": "把城市交通仿真、LLM 可执行程序和街景条件视频渲染结合，用缓存维持多车视角外观一致。",
-      "why_read": "适合研究显式世界状态与视频渲染如何分工，也能看多主体和可编程 what-if 场景。",
-      "limitation": "城市专用数据和仿真依赖较强，需检查生成画质、多车同步和状态遵循的独立证据。",
-      "read_focus": "仿真到视频接口、server/client agent、Consensus Cache。",
-      "deep_read": true,
-      "evidence_level": "abstract",
-      "rank": 5,
+      "affiliation_quote": "NAVER AI Lab",
+      "contribution": "Seoul Drive Model先把自然语言情景请求转成可执行的交通仿真程序，再用仿真状态和街景渲染视频，并缓存车辆及场景外观以维持跨视角一致性。正文分别评测渲染质量和完整系统的请求执行。 ([arxiv.org](https://arxiv.org/html/2612.11222v1))",
+      "why_read": "适合了解混合式世界模型：由显式模拟器决定发生什么，由视频生成器决定看起来怎样，再分别评测两者。",
+      "limitation": "迁移到其他城市需要车道级地图、信号与交通数据，以及路线附近的街景；首尔基准结果不是跨城市泛化证据。 ([arxiv.org](https://arxiv.org/html/2612.11222v1))",
+      "read_focus": "读§3.1和§3.3，再看§4.3–4.4及表4，区分渲染质量、程序执行和模拟反馈的贡献。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 6,
       "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
       "abstract_url": "https://arxiv.org/abs/2612.11222v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11222v1",
@@ -154,22 +302,108 @@
       ]
     },
     {
-      "id": "2612.10496v1",
+      "id": "2611.09894v2",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d",
+        "action-planning"
+      ],
+      "organization": "Microsoft",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2611.09894v2",
+      "affiliation_quote": "Microsoft Research",
+      "contribution": "Video-Coder训练代理编写并执行动态3D场景程序，把渲染出的草稿视频交给下游生成器。强化学习结合执行奖励与视频奖励，并随训练推进降低前者权重。 ([arxiv.org](https://arxiv.org/html/2611.09894v2))",
+      "why_read": "能学到如何训练一个负责布局和运动的中间模块，以及如何让监督从‘程序能运行’逐步转向‘草稿表达了正确的运动和构图’。11月首发，12月7日更新至v2；不把修订视为新增显著收益。",
+      "limitation": "双奖励的关键消融是在MiniMax-H3和PhyGenBench的组合上做的；不能据此把同样的收益外推到其他生成器和任务。 ([arxiv.org](https://arxiv.org/html/2611.09894v2))",
+      "read_focus": "读§3.2–3.3的执行环境和奖励退火，再看§4.3中仅SFT、单项奖励和固定权重的对照。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "Video-Coder: Reinforcing Agentic Coding for Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2611.09894v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.09894v2",
+      "published": "2026-11-06T18:59:57Z",
+      "updated": "2026-12-07T18:38:16Z",
+      "is_update": true,
+      "priority_companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "2605.09693v2",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "data-evaluation"
+      ],
+      "organization": "Apple",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2605.09693v2",
+      "affiliation_quote": "Apple",
+      "contribution": "论文在空间谜题上用动作序列监督视觉语言模型，探查其隐藏状态能否解码出中间视觉状态，再把下一状态的视觉词元放入推理序列。正文用保持词元数量和位置不变的替换实验，检验收益是否来自视觉内容。 ([arxiv.org](https://arxiv.org/html/2605.09693v2))",
+      "why_read": "适合对照像素生成式世界模型：能学到怎样区分‘内部状态可以被读出’和‘模型确实用到了生成的状态信息’。5月首发，12月7日更新至v2；未判定具体实验是否为本次新增。",
+      "limitation": "证据来自所构造的空间谜题，主要是开环动作序列；不等同于学会开放环境物理或真实机器人闭环控制。 ([arxiv.org](https://arxiv.org/html/2605.09693v2))",
+      "read_focus": "读§3.2–3.4，再看§4.2–4.3和表1的视觉词元替换对照。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "Do multimodal models imagine electric sheep?",
+      "abstract_url": "https://arxiv.org/abs/2605.09693v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.09693v2",
+      "published": "2026-05-10T18:25:52Z",
+      "updated": "2026-12-07T05:23:00Z",
+      "is_update": true,
+      "priority_companies": [
+        "Apple"
+      ]
+    },
+    {
+      "id": "2604.13425v2",
       "topics": [
         "video-generation"
       ],
-      "organization": "京东 / 高校合作",
+      "organization": "Tencent",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2604.13425v2",
+      "affiliation_quote": "Tencent",
+      "contribution": "VibeFlow用自监督扰动构造结构与色光相分离的训练信号，再用残差速度场和结构失真一致性正则减轻编辑过程中产生的结构偏移。正文比较了重光照、重着色方法，并展示关键设计的消融。 ([arxiv.org](https://arxiv.org/html/2604.13425v2))",
+      "why_read": "能学到在缺少配对编辑视频时，如何用数据构造把外观编辑与结构保真分开，并诊断全局稳定但局部细节仍漂移的情况。4月首发，12月7日更新至v2；未把修订认定为新增重要结果。",
+      "limitation": "验证重点是保留源结构的色彩与光照编辑，不宜用来推断对几何改造或动作编辑的效果。 ([arxiv.org](https://arxiv.org/html/2604.13425v2))",
+      "read_focus": "读§3.3–3.4、表1和§4.4，重点对照全局结构稳定与眼部等细部保真是否同步改善。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning",
+      "abstract_url": "https://arxiv.org/abs/2604.13425v2",
+      "pdf_url": "https://arxiv.org/pdf/2604.13425v2",
+      "published": "2026-04-15T02:51:26Z",
+      "updated": "2026-12-07T06:35:12Z",
+      "is_update": true,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.10496v1",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "JD.com",
       "organization_kind": "company",
       "affiliation_verified": true,
       "affiliation_source": "https://arxiv.org/html/2612.10496v1",
       "affiliation_quote": "JD.com",
-      "contribution": "用商品身份、视频文字和创意连贯性奖励，对电商视频生成做 GRPO 后训练。",
-      "why_read": "补充大厂视频生成的实际后训练需求，奖励设计可作为通用 controllable video 的参考。",
-      "limitation": "任务偏电商，需核对奖励是否被投机优化以及开放领域生成能力的变化。",
-      "read_focus": "三个奖励的定义、训练协议、人类偏好与消融。",
+      "contribution": "EVFGen先做领域监督微调，再用GRPO直接优化商品身份一致性、画面文字稳定性和创意连贯性三类奖励，不另训练专门的奖励模型。正文提供了奖励消融和人工偏好对照。 ([arxiv.org](https://arxiv.org/html/2612.10496v1))",
+      "why_read": "适合做垂直领域图生视频后训练的读者：能看到怎样把业务质量要求拆成可优化信号，以及怎样用人工比较检查自动奖励是否对齐实际偏好。",
+      "limitation": "人工偏好验证围绕电商视觉特效及文中选定的模型；不能据此假定同一组奖励适用于通用视频生成。 ([arxiv.org](https://arxiv.org/html/2612.10496v1))",
+      "read_focus": "读§III-B的奖励定义，再看§IV-F–G的消融和人工偏好设置，区分训练目标提升与独立评价。",
       "deep_read": false,
-      "evidence_level": "abstract",
-      "rank": 6,
+      "evidence_level": "body",
+      "rank": 10,
       "title": "EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning",
       "abstract_url": "https://arxiv.org/abs/2612.10496v1",
       "pdf_url": "https://arxiv.org/pdf/2612.10496v1",
@@ -179,111 +413,6 @@
       "priority_companies": [
         "JD.com"
       ]
-    },
-    {
-      "id": "2612.10879v1",
-      "topics": [
-        "video-generation",
-        "efficiency"
-      ],
-      "organization": "Horizon Robotics / 清华等",
-      "organization_kind": "company",
-      "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.10879v1",
-      "affiliation_quote": "Horizon Robotics; Tsinghua University; Wuhan University",
-      "contribution": "通过重新加噪后的教师修正和高噪声监督门控，缓解 DMD 蒸馏时的分布不匹配。",
-      "why_read": "适合关注少步视频生成，能与 self-forcing、causal-forcing 等蒸馏路线衔接。",
-      "limitation": "产业团队，未计入当前优先大厂名单；需核对额外教师计算和质量收益是否抵消。",
-      "read_focus": "Noise-Cycle Correction、高噪声门控、视频与因果模型消融。",
-      "deep_read": false,
-      "evidence_level": "abstract",
-      "rank": 7,
-      "title": "Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation",
-      "abstract_url": "https://arxiv.org/abs/2612.10879v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.10879v1",
-      "published": "2026-12-07T11:42:26Z",
-      "updated": "2026-12-07T11:42:26Z",
-      "is_update": false,
-      "priority_companies": []
-    },
-    {
-      "id": "2612.10366v1",
-      "topics": [
-        "world-model",
-        "interactive-streaming",
-        "efficiency"
-      ],
-      "organization": "Lovart AI / 清华 / 北大等",
-      "organization_kind": "company",
-      "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.10366v1",
-      "affiliation_quote": "Lovart AI; Tsinghua University; Peking University; Georgia Institute of Technology",
-      "contribution": "用语义动作 bank 和分阶段因果适配，将冻结视频主干改造成少数据的四步流式世界模型。",
-      "why_read": "小数据与轻量适配路径有借鉴价值；使用 MiniMax 主干不代表论文来自 MiniMax。",
-      "limitation": "需核对动作覆盖范围、未见场景泛化，以及完整流式系统的速度和显存。",
-      "read_focus": "语义动作初始化、注意力与缓存分阶段转换、在线蒸馏。",
-      "deep_read": false,
-      "evidence_level": "abstract",
-      "rank": 8,
-      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
-      "abstract_url": "https://arxiv.org/abs/2612.10366v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.10366v1",
-      "published": "2026-12-07T05:24:36Z",
-      "updated": "2026-12-07T05:24:36Z",
-      "is_update": false,
-      "priority_companies": []
-    },
-    {
-      "id": "2612.10446v1",
-      "topics": [
-        "video-generation",
-        "efficiency"
-      ],
-      "organization": "Stanford University",
-      "organization_kind": "academic",
-      "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.10446v1",
-      "affiliation_quote": "Stanford University",
-      "contribution": "依据时空频谱安排逐步升分辨率和局部稀疏注意力，减少图像与视频扩散计算。",
-      "why_read": "补充通用生成加速路线，能够比较训练免费加速、后训练和重新预训练的不同设置。",
-      "limitation": "摘要列出的多个倍数来自不同设置，需检查画质损失、硬件和额外训练预算。",
-      "read_focus": "频谱到调度的映射、视频质量-延迟曲线、与少步蒸馏的兼容性。",
-      "deep_read": false,
-      "evidence_level": "abstract",
-      "rank": 9,
-      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
-      "abstract_url": "https://arxiv.org/abs/2612.10446v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.10446v1",
-      "published": "2026-12-07T06:46:34Z",
-      "updated": "2026-12-07T06:46:34Z",
-      "is_update": false,
-      "priority_companies": []
-    },
-    {
-      "id": "2612.11383v1",
-      "topics": [
-        "video-generation",
-        "efficiency"
-      ],
-      "organization": "Westlake / 上海交通大学",
-      "organization_kind": "academic",
-      "affiliation_verified": true,
-      "affiliation_source": "https://arxiv.org/html/2612.11383v1",
-      "affiliation_quote": "Westlake University; Shanghai Jiao Tong University",
-      "contribution": "在音视频双流扩散中主要缓存视频计算，同时保留视频到音频的跨模态残差以维持同步。",
-      "why_read": "适合跟踪原生音视频生成的效率问题：单模态缓存经验不能直接照搬。",
-      "limitation": "需检查不同 AV 主干的同步评测、缓存内存占用和真实端到端收益。",
-      "read_focus": "异步调度、跨模态误差判据、AV-critical token 选择。",
-      "deep_read": false,
-      "evidence_level": "abstract",
-      "rank": 10,
-      "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
-      "abstract_url": "https://arxiv.org/abs/2612.11383v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11383v1",
-      "published": "2026-12-07T16:13:36Z",
-      "updated": "2026-12-07T16:13:36Z",
-      "is_update": false,
-      "priority_companies": []
     }
   ]
 }
