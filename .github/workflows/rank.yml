@@ -1,0 +1,129 @@
+name: Rank Daily Papers
+
+on:
+  # Initial API verification; removed after the first successful production run.
+  push:
+    branches: [main]
+    paths: [".github/workflows/rank.yml"]
+  workflow_dispatch:
+    inputs:
+      latest_days:
+        description: "Number of recent nonempty archived dates (1-7)"
+        required: true
+        default: "1"
+      rerank:
+        description: "Replace existing rankings (uses additional API credits)"
+        type: boolean
+        default: false
+  workflow_run:
+    workflows: ["Fetch Daily Arxiv Papers"]
+    types: [completed]
+  schedule:
+    - cron: "30 14 * * *" # Fallback: 09:30 EST / 10:30 EDT.
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: daily-paper-ranking
+  cancel-in-progress: false
+
+jobs:
+  rank:
+    # Automatic inference is opt-in. Only the default branch can access the key.
+    if: >-
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      (github.event_name == 'workflow_dispatch' || github.event_name == 'push' || vars.ENABLE_AI_RANKING == 'true') &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == github.event.repository.default_branch))
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependency
+        run: python -m pip install 'requests==2.*'
+
+      - name: Verify local ranking checks
+        run: python -m unittest discover -s tests -v
+
+      - name: Generate reading priorities
+        env:
+          # Scope the key to this invocation; never save it in report artifacts.
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.2-sol' }}
+          LATEST_DAYS: ${{ inputs.latest_days || '1' }}
+          RERANK: ${{ github.event_name == 'push' || inputs.rerank }}
+        run: |
+          python - <<'PY'
+          import os
+          import subprocess
+
+          if not os.environ.get("OPENAI_API_KEY"):
+              raise SystemExit("Add repository secret OPENAI_API_KEY from your linked API organization first.")
+          days = int(os.environ["LATEST_DAYS"])
+          if not 1 <= days <= 7:
+              raise SystemExit("latest_days must be between 1 and 7")
+          command = ["python", "rank_papers.py", "--latest-days", str(days)]
+          if os.environ.get("RERANK") == "true":
+              command.append("--force")
+          subprocess.run(command, check=True)
+          PY
+
+      - name: Upload reading report
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper-reading-priorities
+          path: |
+            reading.html
+            reading_rankings/*.json
+          if-no-files-found: error
+
+      - name: Add run summary
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          index = json.loads(Path("reading_rankings/index.json").read_text())
+          lines = ["### Reading priorities", "", "| Archive date | Papers screened | Ranked |", "|---|---:|---:|"]
+          for entry in index[:7]:
+              lines.append(f"| {entry['date']} | {entry['source_count']} | {entry['count']} |")
+          lines.extend(["", "Download the paper-reading-priorities artifact, or open reading.html on the repository's Pages site."])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
+              stream.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Save rankings
+        id: save
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reading_rankings reading.html
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m 'Update paper reading priorities'
+          git pull --rebase origin "$DEFAULT_BRANCH"
+          git push origin "HEAD:$DEFAULT_BRANCH"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Refresh GitHub Pages
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

@@ -1,0 +1,58 @@
+{
+  "name": "World Model / Video Gen · 大厂优先",
+  "organization_mode": "prefer",
+  "top_k": 10,
+  "max_deep_reads": 5,
+  "batch_size": 60,
+  "shortlist_size": 30,
+  "priority_companies": {
+    "Google / DeepMind": ["Google", "DeepMind"],
+    "Meta": ["Meta", "Facebook"],
+    "NVIDIA": ["NVIDIA"],
+    "Microsoft": ["Microsoft", "MSRA"],
+    "OpenAI": ["OpenAI"],
+    "ByteDance": ["ByteDance", "字节跳动"],
+    "Alibaba": ["Alibaba", "阿里巴巴"],
+    "Tencent": ["Tencent", "腾讯"],
+    "Kuaishou / Kling": ["Kuaishou", "KlingAI Research", "快手"],
+    "Huawei": ["Huawei", "华为"],
+    "Meituan": ["Meituan", "美团"],
+    "JD.com": ["JD.com", "京东"],
+    "NAVER": ["NAVER"],
+    "vivo": ["vivo"],
+    "Baidu": ["Baidu", "百度"],
+    "Adobe": ["Adobe"],
+    "Amazon": ["Amazon", "AWS"],
+    "Apple": ["Apple"],
+    "Tesla / Waymo": ["Tesla", "Waymo"]
+  },
+  "topic_labels": {
+    "world-model": "世界模型",
+    "video-generation": "视频生成",
+    "interactive-streaming": "交互与流式",
+    "geometry-3d4d": "3D / 4D",
+    "action-planning": "动作与规划",
+    "efficiency": "生成效率",
+    "data-evaluation": "数据与评测"
+  },
+  "topics": {
+    "world-model": "世界模型：可预测、可交互的环境和状态演化",
+    "video-generation": "视频生成：T2V、I2V、音视频联合生成、可控生成",
+    "interactive-streaming": "实时交互、流式生成、长视频、记忆与一致性",
+    "geometry-3d4d": "3D/4D、几何、生成式渲染、场景表示",
+    "action-planning": "动作条件预测、world action model、规划与机器人",
+    "efficiency": "视频和世界模型的蒸馏、缓存、注意力与训练效率",
+    "data-evaluation": "相关的数据集、评测、可靠性与泛化"
+  },
+  "instructions": [
+    "先满足 topic 相关性，再优先有上述公司参与且机构证据已核实的论文；高校合作算公司参与。",
+    "Physics 和 test-time training 都只是子方向，不得作为必选条件。",
+    "标题、摘要没有直接出现关键词也可以入选；仅用或引用某公司的模型不算该公司参与。",
+    "研究机构以该论文的作者单位或官方项目页为准，不按作者当前雇主或名气推断。",
+    "机构未知时标为未知，不编造；正文未检查时只作摘要初评。",
+    "最多推荐五篇精读，值得读的不足五篇就少推荐；榜单最多十篇，不凑数。",
+    "同一论文按不带版本号的 arXiv ID 去重，旧论文更新明确标注，避免重复推荐。",
+    "推荐理由写清能学到什么；指标只写原文可支持的结论，并注明作者报告。",
+    "在同等级候选中保留方向多样性，覆盖视频生成和 world model 的不同路线。"
+  ]
+}

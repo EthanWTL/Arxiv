@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-08",
+  "generator": "本次 Codex 对话样例 · 摘要初评与作者单位核实",
+  "source_count": 299,
+  "reviewed_candidates": null,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-07.json",
+  "coverage_note": "取仓库最近三个非空归档日：2026-11-30、12-01、12-07，并非连续三天；本样例已核实入榜作者单位，阅读建议主要依据摘要，尚未逐篇精读正文。",
+  "usage": [],
+  "summary": "6 篇已核实有大厂参与：Adobe、腾讯、快手、NVIDIA、NAVER 和京东。先读前五，分别覆盖可控 4D 视频、世界记忆数据、视频动作模型、运动规划及可编程驾驶世界。",
+  "papers": [
+    {
+      "id": "2612.11686v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "Adobe / Johns Hopkins",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.11686v1",
+      "affiliation_quote": "Adobe; Johns Hopkins University",
+      "contribution": "把参考外观和 4D 运动的对应关系显式编码为 RGB/XYZ 条件，用同一模型做多种组合和编辑任务。",
+      "why_read": "大厂通用可控视频路线，重点是身份与运动绑定；可与腾讯 Ref-Renderer 对照阅读。",
+      "limitation": "需检查重建和运动 handle 的适用范围，以及单目重建错误对控制的影响。",
+      "read_focus": "RGB/XYZ 对应、跨时间重投影、分阶段推理和任务消融。",
+      "deep_read": true,
+      "evidence_level": "abstract",
+      "rank": 1,
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "abstract_url": "https://arxiv.org/abs/2612.11686v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11686v1",
+      "published": "2026-12-07T18:53:34Z",
+      "updated": "2026-12-07T18:53:34Z",
+      "is_update": false,
+      "priority_companies": [
+        "Adobe"
+      ]
+    },
+    {
+      "id": "2612.11702v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "data-evaluation",
+        "geometry-3d4d"
+      ],
+      "organization": "腾讯 ARC Lab / 清华等",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.11702v1",
+      "affiliation_quote": "ARC Lab, Tencent IEG; Tsinghua University; Shanghai Jiao Tong University",
+      "contribution": "构建多模态、多精度 proxy 条件数据及重访评测，并用几何引导历史检索增强外观记忆。",
+      "why_read": "适合把握腾讯在交互世界的数据与持久记忆路线，数据设计和评测协议都值得细看。",
+      "limitation": "数据主要来自合成游戏场景；需核对真实场景泛化和不同模型使用的输入是否一致。",
+      "read_focus": "数据引擎、proxy 精度、memory tracing 与重访一致性协议。",
+      "deep_read": true,
+      "evidence_level": "abstract",
+      "rank": 2,
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "abstract_url": "https://arxiv.org/abs/2612.11702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+      "published": "2026-12-07T18:57:21Z",
+      "updated": "2026-12-07T18:57:21Z",
+      "is_update": false,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.11656v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "action-planning"
+      ],
+      "organization": "快手 KlingAI / HKUST",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.11656v1",
+      "affiliation_quote": "KlingAI Research; The Hong Kong University of Science and Technology",
+      "contribution": "把机器人动作表示为紧凑、相机解耦的视频，使策略、动作条件预测和逆动态共享视频框架。",
+      "why_read": "直接对应大厂 video model 向具身 world/action model 扩展，值得看统一表示能解决什么。",
+      "limitation": "需核对不同任务是否真正共享参数和配置，以及闭环延迟、相机变化和真实机器人结果。",
+      "read_focus": "动作视频表示、统一任务接口、闭环控制与泛化实验。",
+      "deep_read": true,
+      "evidence_level": "abstract",
+      "rank": 3,
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "abstract_url": "https://arxiv.org/abs/2612.11656v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11656v1",
+      "published": "2026-12-07T18:44:17Z",
+      "updated": "2026-12-07T18:44:17Z",
+      "is_update": false,
+      "priority_companies": [
+        "Kuaishou / Kling"
+      ]
+    },
+    {
+      "id": "2612.10531v1",
+      "topics": [
+        "video-generation",
+        "action-planning"
+      ],
+      "organization": "NVIDIA / 南京大学 / Princeton 等",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10531v1",
+      "affiliation_quote": "NVIDIA; Nanjing University; Princeton University; UC San Diego",
+      "contribution": "先为首帧对象预测独立于相机的运动计划，再训练视频生成器跟随该计划。",
+      "why_read": "给出显式决定谁移动、往哪里移动的通用 I2V 设计；可对照直接端到端生成。",
+      "limitation": "物理指标只是验证的一部分；需同时看开放提示、相机解耦和运动计划预测错误。",
+      "read_focus": "运动计划表示、三阶段训练、对象与相机运动的分离。",
+      "deep_read": true,
+      "evidence_level": "abstract",
+      "rank": 4,
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.10531v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10531v1",
+      "published": "2026-12-07T07:44:10Z",
+      "updated": "2026-12-07T07:44:10Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.11222v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "interactive-streaming"
+      ],
+      "organization": "NAVER AI Lab / KAIST 等",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.11222v1",
+      "affiliation_quote": "NAVER AI Lab; KAIST AI; SNU AIIS",
+      "contribution": "把城市交通仿真、LLM 可执行程序和街景条件视频渲染结合，用缓存维持多车视角外观一致。",
+      "why_read": "适合研究显式世界状态与视频渲染如何分工，也能看多主体和可编程 what-if 场景。",
+      "limitation": "城市专用数据和仿真依赖较强，需检查生成画质、多车同步和状态遵循的独立证据。",
+      "read_focus": "仿真到视频接口、server/client agent、Consensus Cache。",
+      "deep_read": true,
+      "evidence_level": "abstract",
+      "rank": 5,
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "abstract_url": "https://arxiv.org/abs/2612.11222v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11222v1",
+      "published": "2026-12-07T14:49:11Z",
+      "updated": "2026-12-07T14:49:11Z",
+      "is_update": false,
+      "priority_companies": [
+        "NAVER"
+      ]
+    },
+    {
+      "id": "2612.10496v1",
+      "topics": [
+        "video-generation"
+      ],
+      "organization": "京东 / 高校合作",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10496v1",
+      "affiliation_quote": "JD.com",
+      "contribution": "用商品身份、视频文字和创意连贯性奖励，对电商视频生成做 GRPO 后训练。",
+      "why_read": "补充大厂视频生成的实际后训练需求，奖励设计可作为通用 controllable video 的参考。",
+      "limitation": "任务偏电商，需核对奖励是否被投机优化以及开放领域生成能力的变化。",
+      "read_focus": "三个奖励的定义、训练协议、人类偏好与消融。",
+      "deep_read": false,
+      "evidence_level": "abstract",
+      "rank": 6,
+      "title": "EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning",
+      "abstract_url": "https://arxiv.org/abs/2612.10496v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10496v1",
+      "published": "2026-12-07T07:25:44Z",
+      "updated": "2026-12-07T07:25:44Z",
+      "is_update": false,
+      "priority_companies": [
+        "JD.com"
+      ]
+    },
+    {
+      "id": "2612.10879v1",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "Horizon Robotics / 清华等",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10879v1",
+      "affiliation_quote": "Horizon Robotics; Tsinghua University; Wuhan University",
+      "contribution": "通过重新加噪后的教师修正和高噪声监督门控，缓解 DMD 蒸馏时的分布不匹配。",
+      "why_read": "适合关注少步视频生成，能与 self-forcing、causal-forcing 等蒸馏路线衔接。",
+      "limitation": "产业团队，未计入当前优先大厂名单；需核对额外教师计算和质量收益是否抵消。",
+      "read_focus": "Noise-Cycle Correction、高噪声门控、视频与因果模型消融。",
+      "deep_read": false,
+      "evidence_level": "abstract",
+      "rank": 7,
+      "title": "Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.10879v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10879v1",
+      "published": "2026-12-07T11:42:26Z",
+      "updated": "2026-12-07T11:42:26Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.10366v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "Lovart AI / 清华 / 北大等",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10366v1",
+      "affiliation_quote": "Lovart AI; Tsinghua University; Peking University; Georgia Institute of Technology",
+      "contribution": "用语义动作 bank 和分阶段因果适配，将冻结视频主干改造成少数据的四步流式世界模型。",
+      "why_read": "小数据与轻量适配路径有借鉴价值；使用 MiniMax 主干不代表论文来自 MiniMax。",
+      "limitation": "需核对动作覆盖范围、未见场景泛化，以及完整流式系统的速度和显存。",
+      "read_focus": "语义动作初始化、注意力与缓存分阶段转换、在线蒸馏。",
+      "deep_read": false,
+      "evidence_level": "abstract",
+      "rank": 8,
+      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+      "abstract_url": "https://arxiv.org/abs/2612.10366v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10366v1",
+      "published": "2026-12-07T05:24:36Z",
+      "updated": "2026-12-07T05:24:36Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.10446v1",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "Stanford University",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10446v1",
+      "affiliation_quote": "Stanford University",
+      "contribution": "依据时空频谱安排逐步升分辨率和局部稀疏注意力，减少图像与视频扩散计算。",
+      "why_read": "补充通用生成加速路线，能够比较训练免费加速、后训练和重新预训练的不同设置。",
+      "limitation": "摘要列出的多个倍数来自不同设置，需检查画质损失、硬件和额外训练预算。",
+      "read_focus": "频谱到调度的映射、视频质量-延迟曲线、与少步蒸馏的兼容性。",
+      "deep_read": false,
+      "evidence_level": "abstract",
+      "rank": 9,
+      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.10446v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10446v1",
+      "published": "2026-12-07T06:46:34Z",
+      "updated": "2026-12-07T06:46:34Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.11383v1",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "Westlake / 上海交通大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.11383v1",
+      "affiliation_quote": "Westlake University; Shanghai Jiao Tong University",
+      "contribution": "在音视频双流扩散中主要缓存视频计算，同时保留视频到音频的跨模态残差以维持同步。",
+      "why_read": "适合跟踪原生音视频生成的效率问题：单模态缓存经验不能直接照搬。",
+      "limitation": "需检查不同 AV 主干的同步评测、缓存内存占用和真实端到端收益。",
+      "read_focus": "异步调度、跨模态误差判据、AV-critical token 选择。",
+      "deep_read": false,
+      "evidence_level": "abstract",
+      "rank": 10,
+      "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.11383v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11383v1",
+      "published": "2026-12-07T16:13:36Z",
+      "updated": "2026-12-07T16:13:36Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}

@@ -21,7 +21,7 @@ RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 _last_api_request_at = 0.0
 
 # Default categories.
-CATEGORIES = ["cs.CV", "cs.MM"]
+CATEGORIES = ["cs.CV", "cs.MM", "cs.AI", "cs.LG", "cs.RO"]
 
 
 def _float_env(name: str, default: float) -> float:

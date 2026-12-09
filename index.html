@@ -2,13 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Daily ArXiv Papers</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <h1>Daily ArXiv Papers</h1>
-    <div class="subtle">cs.CV · cs.MM</div>
+    <div class="subtle">cs.CV · cs.MM · cs.AI · cs.LG · cs.RO</div>
+    <p><a href="reading.html">阅读优先级 · 大厂与 Topic</a></p>
   </header>
 
   <section class="controls">
@@ -20,6 +22,7 @@
 
     <div class="control-row">
       <div class="chip-row" id="presetChips" aria-label="Quick filters">
+        <button class="chip" data-term="world model">World Model</button>
         <button class="chip" data-term="llm">LLM</button>
         <button class="chip" data-term="multimodal">Multimodal</button>
         <button class="chip" data-term="diffusion">Diffusion</button>
@@ -32,6 +35,9 @@
       <div class="label">Categories:</div>
         <label class="pill"><input type="checkbox" class="cat" value="cs.CV" checked> cs.CV</label>
         <label class="pill"><input type="checkbox" class="cat" value="cs.MM" checked> cs.MM</label>
+        <label class="pill"><input type="checkbox" class="cat" value="cs.AI" checked> cs.AI</label>
+        <label class="pill"><input type="checkbox" class="cat" value="cs.LG" checked> cs.LG</label>
+        <label class="pill"><input type="checkbox" class="cat" value="cs.RO" checked> cs.RO</label>
 
       <div class="spacer"></div>
 

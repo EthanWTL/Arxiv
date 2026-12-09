@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>论文阅读优先级 · World Model / Video Gen</title>
+  <style>
+    :root{color-scheme:light;--bg:#f6f7f9;--ink:#142239;--muted:#64748b;--line:#e2e8f0;--blue:#0969b5;--pale:#eaf4fc}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans SC",sans-serif}
+    main{max-width:1080px;margin:auto;padding:32px 20px 64px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+    .eyebrow{color:var(--blue);font-size:12px;letter-spacing:1px;font-weight:700}h1{font-size:clamp(25px,4vw,38px);margin:6px 0}h2{margin:0;font-size:19px;line-height:1.5}.intro,.muted{color:var(--muted)}.intro{max-width:800px;margin:10px 0 24px}
+    .controls,.day-summary,.paper{background:#fff;border:1px solid var(--line);border-radius:14px}.controls{padding:16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+    select,input{font:inherit}select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;max-width:100%;min-width:0}label{display:flex;gap:7px;align-items:center}.controls label{font-size:14px}
+    .day-summary{padding:18px 20px;margin-bottom:20px;border-left:4px solid var(--blue)}.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:13px}.stat{background:var(--pale);border-radius:6px;padding:3px 9px}
+    .coverage{font-size:12px;color:var(--muted);margin:10px 0 0}.paper{margin:14px 0;padding:20px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}.rank{font-size:26px;font-weight:750;color:#a1afbf}.paper.deep .rank{color:var(--blue)}
+    .badges{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.badge{padding:2px 8px;border-radius:6px;font-size:12px;background:#f1f5f9;color:#475569}.badge.company{background:#e8f2ff;color:#075998}.badge.deep{background:#e9f7ee;color:#16713c}.badge.update{background:#fff5dd;color:#946200}
+    .contribution{margin:10px 0}.detail{margin:7px 0;color:#42546b;font-size:14px}.detail strong{color:var(--ink);font-weight:600}.sources{font-size:12px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    details{font-size:12px;color:var(--muted);margin-top:8px}summary{cursor:pointer}.evidence{overflow-wrap:anywhere}.empty{text-align:center;color:var(--muted);padding:36px}.footer{font-size:12px;color:var(--muted);margin-top:25px}
+    @media(max-width:600px){main{padding:22px 12px 40px}.paper{padding:15px 12px;grid-template-columns:30px minmax(0,1fr);gap:8px}.rank{font-size:22px}h2{font-size:17px}.controls{gap:12px}.controls label{width:100%}}
+  </style>
+</head>
+<body>
+<main>
+  <a href="index.html">← 全部论文</a>
+  <div class="eyebrow">WORLD MODEL / VIDEO GENERATION</div>
+  <h1>今天，先读哪几篇？</h1>
+  <p class="intro">按 topic 相关性筛选，优先推荐已核实有大厂参与的工作。每天最多 10 篇候选、最多 5 篇精读；论文更新和判断依据分别标注。</p>
+  <div class="controls" aria-label="阅读榜筛选">
+    <label>归档日期 <select id="day" aria-label="归档日期"></select></label>
+    <label>Topic <select id="topic" aria-label="Topic"><option value="">全部方向</option></select></label>
+    <label><input type="checkbox" id="companyOnly">仅看已核实的大厂论文</label>
+    <label><input type="checkbox" id="deepOnly">仅看精读候选</label>
+  </div>
+  <section class="day-summary" id="summary" aria-live="polite"></section>
+  <section id="papers" aria-label="论文排名"></section>
+  <p class="footer">排名表示针对当前兴趣的阅读优先级。论文中的效果属于作者报告，未在本项目复现。机构证据以所链接版本的作者单位为准。</p>
+</main>
+<script id="report-data" type="application/json">__REPORT_DATA__</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("report-data").textContent);
+const day = document.getElementById("day");
+const topic = document.getElementById("topic");
+const companyOnly = document.getElementById("companyOnly");
+const deepOnly = document.getElementById("deepOnly");
+function element(tag, text, className){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;}
+function link(text,url){const node=element("a",text);try{if(new URL(url).protocol!=="https:")return element("span",text);}catch{return element("span",text);}node.href=url;node.target="_blank";node.rel="noopener noreferrer";return node;}
+for(const report of DATA.reports){const option=element("option",report.date);option.value=report.date;day.append(option);}
+function topicLabel(key){return DATA.profile.topic_labels?.[key]||DATA.profile.topics[key].split("：")[0];}
+for(const key of Object.keys(DATA.profile.topics)){const option=element("option",topicLabel(key));option.value=key;topic.append(option);}
+function render(){
+  const report=DATA.reports.find(r=>r.date===day.value);
+  const header=document.getElementById("summary");const list=document.getElementById("papers");header.replaceChildren();list.replaceChildren();
+  if(!report){header.append(element("p","还没有阅读榜。"));return;}
+  const filtered=report.papers.filter(p=>(!companyOnly.checked||p.priority_companies.length>0)&&(!deepOnly.checked||p.deep_read)&&(!topic.value||p.topics.includes(topic.value)));
+  header.append(element("h2",report.date+" · 阅读优先级"),element("p",report.summary));
+  const stats=element("div",undefined,"stats");
+  for(const text of ["归档 "+report.source_count+" 篇","入榜 "+report.papers.length+" 篇","大厂参与 "+report.papers.filter(p=>p.priority_companies.length).length+" 篇","精读候选 "+report.papers.filter(p=>p.deep_read).length+" 篇","当前显示 "+filtered.length+" 篇"]){stats.append(element("span",text,"stat"));}
+  header.append(stats,element("p",report.coverage_note,"coverage"));
+  header.append(element("p","生成方式："+report.generator+" · "+report.generated_at.slice(0,10),"coverage"));
+  if(!filtered.length)list.append(element("p","这个筛选条件下没有论文。","empty"));
+  for(const paper of filtered){
+    const card=element("article",undefined,"paper"+(paper.deep_read?" deep":""));card.dataset.paperId=paper.id;
+    card.append(element("div",String(paper.rank).padStart(2,"0"),"rank"));const body=element("div");card.append(body);
+    const title=element("h2");title.append(link(paper.title,paper.abstract_url));body.append(title);
+    const badges=element("div",undefined,"badges");
+    badges.append(element("span",paper.organization,"badge"+(paper.priority_companies.length?" company":"")));
+    badges.append(element("span",paper.deep_read?"精读候选":"浏览 / 收藏","badge"+(paper.deep_read?" deep":"")));
+    if(paper.is_update)badges.append(element("span","版本更新 · "+paper.id.match(/v\d+$/)[0],"badge update"));
+    for(const key of paper.topics)badges.append(element("span",topicLabel(key),"badge"));
+    body.append(badges,element("p",paper.contribution,"contribution"));
+    for(const [label,text] of [["为什么读",paper.why_read],["先看哪里",paper.read_focus],["待核实 / 边界",paper.limitation]]){const p=element("p",undefined,"detail");p.append(element("strong",label+"："),document.createTextNode(text));body.append(p);}
+    const sources=element("div",undefined,"sources");sources.append(link("arXiv",paper.abstract_url),link("PDF",paper.pdf_url),element("span",paper.evidence_level==="body"?"已检查部分正文":"仅摘要初评"));
+    if(paper.affiliation_verified)sources.append(link("作者单位来源",paper.affiliation_source));else sources.append(element("span","机构待核实"));body.append(sources);
+    if(paper.affiliation_verified){const detail=element("details");detail.append(element("summary","查看机构证据"),element("p",paper.affiliation_quote,"evidence"));body.append(detail);}
+    list.append(card);
+  }
+}
+for(const control of [day,topic,companyOnly,deepOnly])control.addEventListener("change",render);
+render();
+</script>
+</body>
+</html>
