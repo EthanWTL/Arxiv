@@ -45,6 +45,7 @@ const companyOnly = document.getElementById("companyOnly");
 const deepOnly = document.getElementById("deepOnly");
 function element(tag, text, className){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;}
 function link(text,url){const node=element("a",text);try{if(new URL(url).protocol!=="https:")return element("span",text);}catch{return element("span",text);}node.href=url;node.target="_blank";node.rel="noopener noreferrer";return node;}
+function generatedTime(value){if(/^\d{4}-\d{2}-\d{2}$/.test(value))return value;const date=new Date(value);return Number.isNaN(date.getTime())?value:new Intl.DateTimeFormat("zh-CN",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false,timeZoneName:"short"}).format(date);}
 for(const report of DATA.reports){const option=element("option",report.date);option.value=report.date;day.append(option);}
 function topicLabel(key){return DATA.profile.topic_labels?.[key]||DATA.profile.topics[key].split("：")[0];}
 for(const key of Object.keys(DATA.profile.topics)){const option=element("option",topicLabel(key));option.value=key;topic.append(option);}
@@ -57,7 +58,7 @@ function render(){
   const stats=element("div",undefined,"stats");
   for(const text of ["归档 "+report.source_count+" 篇","入榜 "+report.papers.length+" 篇","大厂参与 "+report.papers.filter(p=>p.priority_companies.length).length+" 篇","精读候选 "+report.papers.filter(p=>p.deep_read).length+" 篇","当前显示 "+filtered.length+" 篇"]){stats.append(element("span",text,"stat"));}
   header.append(stats,element("p",report.coverage_note,"coverage"));
-  header.append(element("p","生成方式："+report.generator+" · "+report.generated_at.slice(0,10),"coverage"));
+  header.append(element("p","生成方式："+report.generator+" · "+generatedTime(report.generated_at),"coverage"));
   if(!filtered.length)list.append(element("p","这个筛选条件下没有论文。","empty"));
   for(const paper of filtered){
     const card=element("article",undefined,"paper"+(paper.deep_read?" deep":""));card.dataset.paperId=paper.id;

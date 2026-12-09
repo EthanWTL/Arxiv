@@ -217,7 +217,7 @@ def previous_recommendations(rankings_dir, before_day):
     return identifiers
 
 
-def generate_ranking(papers, profile, model, previously_recommended=None):
+def generate_ranking(papers, profile, model, previously_recommended=None, archive_date=None):
     usage, selections = [], {}
     shortlist_schema = object_schema({"candidates": {"type": "array", "items": object_schema({
         "id": {"type": "string"}, "relevance": {"type": "integer", "minimum": 1, "maximum": 5},
@@ -263,7 +263,8 @@ def generate_ranking(papers, profile, model, previously_recommended=None):
         "contribution 概述核心贡献；why_read 说明能学到什么；limitation 写适用边界或待核实点；read_focus 给出优先看的部分。"
         "优先大厂且 topic 相关，按阅读收益排序；旧稿版本更新需要在理由中提示，不能假定有重大新增结果。"
         "不编造分数或代码开源状态，不把模型未验证的效果写成事实。\n"
-        + json.dumps({"profile": profile, "papers": candidates}, ensure_ascii=False)
+        "summary 只概括推荐方向与取舍，不写日期；归档日期由外层页面显示，不采用检索时的当前日期。\n"
+        + json.dumps({"archive_date_et": archive_date, "profile": profile, "papers": candidates}, ensure_ascii=False)
     )
     result, tokens = api_response(prompt, ranking_schema(profile, [p["id"] for p in candidates]), model, search=True)
     usage.append({"stage": "rank", "usage": tokens})
@@ -326,7 +327,7 @@ def main():
             continue
         if papers:
             history = previous_recommendations(args.out_dir, day)
-            result, usage, count = generate_ranking(papers, profile, args.model, history)
+            result, usage, count = generate_ranking(papers, profile, args.model, history, archive_date=day)
         else:
             result, usage, count = {"summary": "归档中当天没有论文，不生成推荐。", "papers": []}, [], 0
         report = {

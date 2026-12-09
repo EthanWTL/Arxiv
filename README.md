@@ -4,20 +4,20 @@
 
 ## 查看样例
 
-直接用浏览器打开 `reading.html`，无需安装依赖或启动服务。样例取远端仓库最近三个非空归档日：**2026-11-30、2026-12-01、2026-12-07**，合计 917 篇输入，每天最多 10 篇入榜、5 篇精读。
+直接用浏览器打开 `reading.html`，无需安装依赖或启动服务。初始样例包含 **2026-11-30、2026-12-01、2026-12-07** 三个归档日，合计 917 篇输入，每天最多 10 篇入榜、5 篇精读。
 
-这不是连续三天。归档中间有空文件和缺档，不能据此认为 arXiv 那些天没有论文。样例由本次 Codex 对话筛选并核实作者单位，阅读建议主要依据摘要，未逐篇精读正文、未复现实验，也没有通过 API 重跑样例。
+这不是连续三天。归档中间有空文件和缺档，不能据此认为 arXiv 那些天没有论文。11 月 30 日和 12 月 1 日保留对话筛选的摘要初评样例；12 月 7 日已通过 GitHub Actions 调用 Responses API 完整实跑。每篇卡片分别标明判断依据和机构来源；本项目未复现作者实验。
 
 页面支持日期、topic、仅大厂、仅精读筛选。大厂是加分项，特别相关的其他论文也会保留。公司名单和 topic 在 `reading_profile.json`；高校与大厂合作算参与，仅采用或引用大厂模型不算。
 
 ## GitHub Actions：配置一次，以后自动
 
-当前抓取流程已配置定时运行。新增的 **Rank Daily Papers** 工作流在抓取成功后生成阅读榜，另有每天 14:30 UTC 的兜底检查。已生成日期默认跳过，避免重复消耗额度。
+抓取与 **Rank Daily Papers** 均已启用自动运行：抓取成功后生成阅读榜，另有每天 14:30 UTC 的兜底检查。已生成日期默认跳过，避免重复消耗额度。
 
 1. 符合条件的 Pro 订阅可先在 ChatGPT **Settings → Billing** 领取 API credits，关联自己拥有的 API 组织。官方说明目前 $100 Pro 对应每月 $100 API credits；订阅需付费满 7 天，首次按剩余周期折算，未用额度到期失效，以账户实际资格为准：[API credits for ChatGPT subscribers](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)。
 2. 为收到赠送额度的组织创建 project API key。在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets** 添加 `OPENAI_API_KEY`；已有的 `GPT_KEY` 也支持。不要把 key 写入仓库或聊天。
-3. 将本次代码更新放到默认分支后，可在 **Actions → Rank Daily Papers → Run workflow** 手动试跑。默认保留已有样例；勾选 `rerank` 会重新调用 API 并替换已有排名。
-4. 确认结果后，在同一设置页的 **Variables** 添加 `ENABLE_AI_RANKING=true`，启用后续自动排名。默认模型是 `gpt-6.2-sol`，可用 `OPENAI_MODEL` variable 修改为账户支持的模型。
+3. 可在 **Actions → Rank Daily Papers → Run workflow** 手动补跑。默认保留已有排名；勾选 `rerank` 会重新调用 API 并替换已有结果。
+4. 后续不用每天点击。如需暂停，在同一设置页的 **Variables** 添加 `ENABLE_AI_RANKING=false`；设为 `true` 或删除该 variable 可恢复。默认模型是 `gpt-6.2-sol`，可用 `OPENAI_MODEL` variable 修改为账户支持的模型。
 
 启用后不用每天点击。输出会保存为 `reading_rankings/YYYY-MM-DD.json` 和独立的 `reading.html`；工作流同时上传 HTML/JSON artifact，页面入口在首页。
 
