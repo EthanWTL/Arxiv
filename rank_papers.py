@@ -30,6 +30,17 @@ def base_id(value):
     return re.sub(r"v\d+$", "", arxiv_id(value))
 
 
+def resolve_input_id(value, lookup):
+    identifier = arxiv_id(value)
+    if identifier in lookup:
+        return identifier
+    if not re.search(r"v\d+$", identifier):
+        matches = [key for key in lookup if base_id(key) == identifier]
+        if len(matches) == 1:
+            return matches[0]
+    raise ValueError(f"Unknown or ambiguous paper: {identifier}")
+
+
 def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
@@ -61,10 +72,10 @@ def object_schema(properties):
     return {"type": "object", "properties": properties, "required": list(properties), "additionalProperties": False}
 
 
-def ranking_schema(profile):
+def ranking_schema(profile, allowed_ids=None):
     text = {"type": "string"}
     paper = object_schema({
-        "id": text,
+        "id": {"type": "string", "enum": list(allowed_ids)} if allowed_ids else text,
         "topics": {"type": "array", "items": {"type": "string", "enum": list(profile["topics"])}},
         "organization": text,
         "organization_kind": {"type": "string", "enum": ["company", "academic", "unknown"]},
@@ -109,8 +120,8 @@ def validate_ranking(result, papers, profile):
     for rank, record in enumerate(result["papers"], 1):
         if not isinstance(record, dict) or not required.issubset(record):
             raise ValueError("Incomplete ranking record")
-        identifier = arxiv_id(record["id"])
-        if identifier not in lookup or base_id(identifier) in seen:
+        identifier = resolve_input_id(record["id"], lookup)
+        if base_id(identifier) in seen:
             raise ValueError(f"Unknown or duplicate paper: {identifier}")
         seen.add(base_id(identifier))
         for key in required - {"topics", "deep_read", "affiliation_verified"}:
@@ -225,14 +236,15 @@ def generate_ranking(papers, profile, model, previously_recommended=None):
         )
         result, tokens = api_response(prompt, shortlist_schema, model)
         usage.append({"stage": "screen", "usage": tokens})
-        allowed = {p["id"] for p in batch}
+        allowed = {p["id"]: p for p in batch}
         candidates = result.get("candidates", [])
         if len(candidates) > 8:
             raise ValueError("Screening returned too many candidates")
         for item in candidates:
-            if item["id"] not in allowed or type(item["relevance"]) is not int or not 1 <= item["relevance"] <= 5:
+            identifier = resolve_input_id(item["id"], allowed)
+            if type(item["relevance"]) is not int or not 1 <= item["relevance"] <= 5:
                 raise ValueError("Screening returned an invalid paper or score")
-            selections[item["id"]] = item
+            selections[identifier] = {**item, "id": identifier}
         print(f"Screened {min(start + len(batch), len(papers))}/{len(papers)}", flush=True)
     previously_recommended = previously_recommended or set()
     eligible = [p for p in selections.values() if base_id(p["id"]) not in previously_recommended]
@@ -253,7 +265,7 @@ def generate_ranking(papers, profile, model, previously_recommended=None):
         "不编造分数或代码开源状态，不把模型未验证的效果写成事实。\n"
         + json.dumps({"profile": profile, "papers": candidates}, ensure_ascii=False)
     )
-    result, tokens = api_response(prompt, ranking_schema(profile), model, search=True)
+    result, tokens = api_response(prompt, ranking_schema(profile, [p["id"] for p in candidates]), model, search=True)
     usage.append({"stage": "rank", "usage": tokens})
     return validate_ranking(result, candidates, profile), usage, len(candidates)
 

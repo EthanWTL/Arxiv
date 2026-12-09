@@ -15,7 +15,7 @@
 当前抓取流程已配置定时运行。新增的 **Rank Daily Papers** 工作流在抓取成功后生成阅读榜，另有每天 14:30 UTC 的兜底检查。已生成日期默认跳过，避免重复消耗额度。
 
 1. 符合条件的 Pro 订阅可先在 ChatGPT **Settings → Billing** 领取 API credits，关联自己拥有的 API 组织。官方说明目前 $100 Pro 对应每月 $100 API credits；订阅需付费满 7 天，首次按剩余周期折算，未用额度到期失效，以账户实际资格为准：[API credits for ChatGPT subscribers](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)。
-2. 为收到赠送额度的组织创建 project API key。在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets** 添加 `OPENAI_API_KEY`。不要把 key 写入仓库或聊天。
+2. 为收到赠送额度的组织创建 project API key。在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets** 添加 `OPENAI_API_KEY`；已有的 `GPT_KEY` 也支持。不要把 key 写入仓库或聊天。
 3. 将本次代码更新放到默认分支后，可在 **Actions → Rank Daily Papers → Run workflow** 手动试跑。默认保留已有样例；勾选 `rerank` 会重新调用 API 并替换已有排名。
 4. 确认结果后，在同一设置页的 **Variables** 添加 `ENABLE_AI_RANKING=true`，启用后续自动排名。默认模型是 `gpt-6.2-sol`，可用 `OPENAI_MODEL` variable 修改为账户支持的模型。
 

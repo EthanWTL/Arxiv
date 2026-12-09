@@ -58,6 +58,7 @@ jobs:
 
       - name: Generate reading priorities
         env:
+          PYTHONUNBUFFERED: "1"
           # Scope the key to this invocation; never save it in report artifacts.
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.GPT_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.2-sol' }}

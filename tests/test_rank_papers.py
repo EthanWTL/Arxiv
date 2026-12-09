@@ -27,8 +27,25 @@ class RankingChecks(unittest.TestCase):
 
     def test_invented_paper_is_rejected(self):
         self.record["id"] = "2612.99999v1"
-        with self.assertRaisesRegex(ValueError, "Unknown or duplicate"):
+        with self.assertRaisesRegex(ValueError, "Unknown or ambiguous"):
             self.validate([self.record])
+
+    def test_unversioned_model_id_resolves_to_the_archived_version(self):
+        self.record["id"] = "2612.11702"
+        checked = self.validate([self.record])["papers"][0]
+        self.assertEqual(checked["id"], "2612.11702v1")
+        self.assertEqual(checked["abstract_url"], "https://arxiv.org/abs/2612.11702v1")
+
+    def test_a_different_explicit_version_is_not_silently_substituted(self):
+        self.record["id"] = "2612.11702v2"
+        with self.assertRaisesRegex(ValueError, "Unknown or ambiguous"):
+            self.validate([self.record])
+
+    def test_an_unversioned_id_cannot_choose_between_multiple_input_versions(self):
+        self.record["id"] = "2612.11702"
+        papers = [self.paper, {**self.paper, "id": "2612.11702v2"}]
+        with self.assertRaisesRegex(ValueError, "Unknown or ambiguous"):
+            self.validate([self.record], papers)
 
     def test_same_paper_cannot_reappear_as_another_version(self):
         second = {**self.paper, "id": "2612.11702v2"}
