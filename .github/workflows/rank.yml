@@ -59,7 +59,7 @@ jobs:
       - name: Generate reading priorities
         env:
           # Scope the key to this invocation; never save it in report artifacts.
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.GPT_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.2-sol' }}
           LATEST_DAYS: ${{ inputs.latest_days || '1' }}
           RERANK: ${{ github.event_name == 'push' || inputs.rerank }}
@@ -69,7 +69,7 @@ jobs:
           import subprocess
 
           if not os.environ.get("OPENAI_API_KEY"):
-              raise SystemExit("Add repository secret OPENAI_API_KEY from your linked API organization first.")
+              raise SystemExit("Add repository secret OPENAI_API_KEY or GPT_KEY from your linked API organization first.")
           days = int(os.environ["LATEST_DAYS"])
           if not 1 <= days <= 7:
               raise SystemExit("latest_days must be between 1 and 7")
