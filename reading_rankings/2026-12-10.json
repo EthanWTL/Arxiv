@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-11T17:06:54.764286+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
+  "source_count": 658,
+  "reviewed_candidates": 30,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-10.json",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22621,
+        "input_tokens_details": {
+          "cache_write_tokens": 22618,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22618
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 724,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 23345
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20969,
+        "input_tokens_details": {
+          "cache_write_tokens": 20966,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20966
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 920,
+        "output_tokens_details": {
+          "reasoning_tokens": 132
+        },
+        "total_tokens": 21889
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21453,
+        "input_tokens_details": {
+          "cache_write_tokens": 21450,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21450
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 799,
+        "output_tokens_details": {
+          "reasoning_tokens": 68
+        },
+        "total_tokens": 22252
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21545,
+        "input_tokens_details": {
+          "cache_write_tokens": 21542,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21542
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 873,
+        "output_tokens_details": {
+          "reasoning_tokens": 99
+        },
+        "total_tokens": 22418
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21801,
+        "input_tokens_details": {
+          "cache_write_tokens": 21798,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21798
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 733,
+        "output_tokens_details": {
+          "reasoning_tokens": 119
+        },
+        "total_tokens": 22534
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21640,
+        "input_tokens_details": {
+          "cache_write_tokens": 21637,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21637
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 512,
+        "output_tokens_details": {
+          "reasoning_tokens": 69
+        },
+        "total_tokens": 22152
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21966,
+        "input_tokens_details": {
+          "cache_write_tokens": 21963,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21963
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 667,
+        "output_tokens_details": {
+          "reasoning_tokens": 91
+        },
+        "total_tokens": 22633
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21565,
+        "input_tokens_details": {
+          "cache_write_tokens": 21562,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21562
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 628,
+        "output_tokens_details": {
+          "reasoning_tokens": 141
+        },
+        "total_tokens": 22193
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21376,
+        "input_tokens_details": {
+          "cache_write_tokens": 21373,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21373
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 648,
+        "output_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "total_tokens": 22024
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20584,
+        "input_tokens_details": {
+          "cache_write_tokens": 20581,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20581
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 793,
+        "output_tokens_details": {
+          "reasoning_tokens": 80
+        },
+        "total_tokens": 21377
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20383,
+        "input_tokens_details": {
+          "cache_write_tokens": 20380,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20380
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 789,
+        "output_tokens_details": {
+          "reasoning_tokens": 63
+        },
+        "total_tokens": 21172
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 85874,
+        "input_tokens_details": {
+          "cache_write_tokens": 18194,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18194
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 5778,
+        "output_tokens_details": {
+          "reasoning_tokens": 2126
+        },
+        "total_tokens": 91652
+      }
+    }
+  ],
+  "summary": "优先推荐已核实有 NVIDIA、腾讯和 Google 参与、且与主题直接相关的论文。五篇精读分别聚焦奖励后训练、稀疏注意力、动作表征、原生 3D 场景生成和长程空间记忆；其余补足双视角规划、多视角视频、相机控制与真机评测。版本更新按当前稿件的阅读价值入选，不把更新本身当作新增成果。",
+  "papers": [
+    {
+      "id": "2612.16508v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "action-planning"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16508v1",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "FlowRDM 对同一提示或状态下的样本按奖励重加权，在固定特征空间中匹配原分布与加权目标，并用匹配方向修正流模型的速度回归目标，无需求奖励梯度。 ([arxiv.org](https://arxiv.org/html/2612.16508v1))",
+      "why_read": "能学到如何把样本之间的相似性用于后训练，而不只是给每条样本单独加权；视频生成与世界模型实验也提供了同一方法跨任务使用的对照。",
+      "limitation": "更新方向依赖所选特征能否表达与奖励有关的差异。解读 Cosmos3 结果时，要把后训练的收益与八选一采样带来的收益分开。 ([arxiv.org](https://arxiv.org/html/2612.16508v1))",
+      "read_focus": "先看第 3 节和算法 1，再看第 5.2 节及附录表 8，核对同协议下的对照和采样设置。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "abstract_url": "https://arxiv.org/abs/2612.16508v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16508v1",
+      "published": "2026-12-10T10:33:43Z",
+      "updated": "2026-12-10T10:33:43Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.16349v1",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16349v1",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "Frame Attention 将注意力拆成区域权重与区域内分布：路由选中的块精确计算，其余块用离线校准的逐头帧内模板近似，而不是直接丢弃。 ([arxiv.org](https://arxiv.org/html/2612.16349v1))",
+      "why_read": "能学到如何利用视频注意力的重复结构设计稀疏近似，以及为什么注意力内核加速不等于整条生成链路同比加速。",
+      "limitation": "作者报告的端到端结果对应特定骨干、视频长度、分辨率与采样步数；VAE 解码等非注意力开销仍在，不能把内核倍率直接当作部署收益。 ([arxiv.org](https://arxiv.org/html/2612.16349v1))",
+      "read_focus": "先看区域权重与模板重建，再看图 4 的内核与端到端延迟，以及附录的稀疏率和分辨率消融。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 2,
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "abstract_url": "https://arxiv.org/abs/2612.16349v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16349v1",
+      "published": "2026-12-10T08:39:49Z",
+      "updated": "2026-12-10T08:39:49Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2611.35609v2",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "geometry-3d4d"
+      ],
+      "organization": "腾讯（Tencent Robotics X、Tencent ARC Lab）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2611.35609v2#page=1",
+      "affiliation_quote": "Tencent Robotics X",
+      "contribution": "SeGo-WAM 在同一视频扩散模型中预测外观、语义和深度，但用可见性掩码限制动作分支只读取语义与几何；部署时可以省去 RGB 生成。 ([arxiv.org](https://arxiv.org/pdf/2611.35609v2))",
+      "why_read": "旧稿 v2 更新，推荐价值在于它用对照实验拆开了两个容易混淆的问题：哪些信号值得在训练时预测，哪些信号应该直接供动作分支使用。",
+      "limitation": "结果不意味着机器人无需 RGB 输入，也不证明外观对所有任务都无用；依赖在线估计深度时，深度估计本身可能成为延迟瓶颈。 ([arxiv.org](https://arxiv.org/pdf/2611.35609v2))",
+      "read_focus": "优先看动作可见性掩码、RoboTwin 外观分支消融，以及 RQ5 对深度来源和部署延迟的分析。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 3,
+      "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+      "abstract_url": "https://arxiv.org/abs/2611.35609v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.35609v2",
+      "published": "2026-11-26T06:19:28Z",
+      "updated": "2026-12-10T09:39:03Z",
+      "is_update": true,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2609.10506v2",
+      "topics": [
+        "world-model",
+        "action-planning"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://utn-air.github.io/DUET-DINO/",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "DUET-DINO 联合预测侧视与腕视的动作条件潜在状态，用双视角目标距离给候选动作序列打分，再用交叉熵法搜索七自由度末端动作。 ([utn-air.github.io](https://utn-air.github.io/DUET-DINO/))",
+      "why_read": "旧稿 v2 更新，适合横向比较单视角、独立双视角和联合预测，理解视角互补如何影响有姿态要求的抓取与抬升。",
+      "limitation": "规划依赖同步的侧视和腕视观测以及目标视图；真机证据来自论文所测的操作任务，不能直接外推到不同传感器配置或更长任务链。 ([arxiv.org](https://arxiv.org/html/2609.10506v2))",
+      "read_focus": "先看第 III-B、III-C 节，再比较表 IV 的分阶段成功率和第 IV-F 节的视角消融。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 4,
+      "title": "DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot Manipulation",
+      "abstract_url": "https://arxiv.org/abs/2609.10506v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.10506v2",
+      "published": "2026-09-09T17:41:38Z",
+      "updated": "2026-12-10T17:45:05Z",
+      "is_update": true,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.16588v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "Google",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16588v1",
+      "affiliation_quote": "Google",
+      "contribution": "TesserOn 将同一时刻的多个视角拼成画布，再沿时间堆叠，用预训练图像 DiT 统一处理原视角换装与新视角补全，并以稠密人体表示建立跨视角对应。 ([arxiv.org](https://arxiv.org/html/2612.16588v1))",
+      "why_read": "能学到如何把视角和时间一致性写进生成任务的组织方式，而不必串联独立的换装与新视角生成模型。",
+      "limitation": "方法面向有服装与人体条件的虚拟试穿，不是通用动态场景模型；即使滚动生成的激活显存有界，采样成本仍随片长和视角扩展而增长。 ([arxiv.org](https://arxiv.org/html/2612.16588v1))",
+      "read_focus": "看视角—时间画布与结构化跨视角注意力；对照第 4.2 节多视角视频实验和第 4.4 节单视角视频消融，避免混读两种设置。 ([arxiv.org](https://arxiv.org/html/2612.16588v1))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 5,
+      "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+      "abstract_url": "https://arxiv.org/abs/2612.16588v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16588v1",
+      "published": "2026-12-10T11:43:50Z",
+      "updated": "2026-12-10T11:43:50Z",
+      "is_update": false,
+      "priority_companies": [
+        "Google / DeepMind"
+      ]
+    },
+    {
+      "id": "2612.16406v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d",
+        "efficiency"
+      ],
+      "organization": "VAST",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://lynne2k.github.io/WorldWithin/",
+      "affiliation_quote": "VAST",
+      "contribution": "WorldWithin 让可学习的场景令牌与视频令牌共同建模，直接解码出可反复渲染的世界坐标系 3D 高斯场景，再用视频扩散评分蒸馏联合生成器。 ([lynne2k.github.io](https://lynne2k.github.io/WorldWithin/))",
+      "why_read": "能学到如何让视频先验直接产出显式、可复用的 3D 场景，而不是先生成一段视频，再从中重建资产。",
+      "limitation": "单图定量比较采用 WorldScore-Static 的 Common200 子集；可沿新轨迹渲染静态场景，不等于已验证动态物体演化或交互响应。 ([arxiv.org](https://arxiv.org/html/2612.16406v1))",
+      "read_focus": "看场景令牌与视频令牌的定向注意力、局部高斯解码，以及四步蒸馏前后的消融。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 6,
+      "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "abstract_url": "https://arxiv.org/abs/2612.16406v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16406v1",
+      "published": "2026-12-10T09:23:16Z",
+      "updated": "2026-12-10T09:23:16Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.16990v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "geometry-3d4d"
+      ],
+      "organization": "南京大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16990v1",
+      "affiliation_quote": "Nanjing University",
+      "contribution": "PersistentMem 保留独立的 RGB-D 关键帧，将其对齐并索引到共享稀疏八叉树，再按目标视角的新增覆盖率选取互补几何；训练中还使用模型自己生成的历史来缓解漂移。 ([arxiv.org](https://arxiv.org/html/2612.16990v1))",
+      "why_read": "能学到两种空间记忆设计的区别：持续融合几何，或保留历史观测、重访时再按需组合。正文给出了两者在重访任务中的直接消融。",
+      "limitation": "关键帧融合对照覆盖 8–14 个视频块；这能支持有限长度内的重访比较，不能外推为任意长度都稳定或已达到实时。 ([arxiv.org](https://arxiv.org/html/2612.16990v1))",
+      "read_focus": "看第 3.2–3.3 节的记忆写入与检索，再看表 4–6，区分记忆表示与抗漂移训练各自的贡献。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.16990v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16990v1",
+      "published": "2026-12-10T16:02:38Z",
+      "updated": "2026-12-10T16:02:38Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.16863v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "Samsung R&D Institute UK",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16863v1",
+      "affiliation_quote": "Samsung R&D Institute UK",
+      "contribution": "VideoSRC 从视频扩散模型的相机适配器读取首帧深度，沿目标轨迹重渲染后送回同一模型作生成条件，并遮掉动态区域，把物体运动留给模型生成。 ([arxiv.org](https://arxiv.org/html/2612.16863v1))",
+      "why_read": "能学到怎样让相机控制与深度估计共享表征，并用固定机位实验把背景漂移和前景运动分开测量。",
+      "limitation": "动态掩码漏检可能让物体被冻住；视角完全转出首帧覆盖范围后，首帧重渲染不再提供几何约束。 ([arxiv.org](https://arxiv.org/html/2612.16863v1))",
+      "read_focus": "连读第 3.2–3.4 节，随后看相机适配器的深度消融、固定机位实验和失败案例。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+      "abstract_url": "https://arxiv.org/abs/2612.16863v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16863v1",
+      "published": "2026-12-10T14:50:12Z",
+      "updated": "2026-12-10T14:50:12Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.09618v2",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "geometry-3d4d",
+        "data-evaluation"
+      ],
+      "organization": "延世大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://kowoonho.github.io/Worlds-at-Anchor/",
+      "affiliation_quote": "Yonsei University",
+      "contribution": "Worlds at Anchor 通过共享 3D 锚点连接不同智能体视图中的对应视频令牌，在生成时沿相机射线细化未观测锚点的深度，并用 SharedScene-Bench 评测跨智能体一致性。 ([kowoonho.github.io](https://kowoonho.github.io/Worlds-at-Anchor/))",
+      "why_read": "v2 版本更新。适合与 PersistentMem 对照：这里的锚点主要解决多个视角在同一生成过程中能否看到同一个场景，而不是跨片段积累记忆。",
+      "limitation": "实验限于两个智能体；锚点特征不作为跨片段持久记忆，因此不能把双视角一致性结果当成长时重访能力。 ([arxiv.org](https://arxiv.org/html/2612.09618v2))",
+      "read_focus": "看第 3.4 节的锚点深度细化，再看 SharedScene-Bench 如何分别评测静态与动态场景。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "abstract_url": "https://arxiv.org/abs/2612.09618v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.09618v2",
+      "published": "2026-12-06T11:01:35Z",
+      "updated": "2026-12-10T14:50:12Z",
+      "is_update": true,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.16633v1",
+      "topics": [
+        "data-evaluation",
+        "action-planning"
+      ],
+      "organization": "Positronic Robotics",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16633v1",
+      "affiliation_quote": "Positronic Robotics",
+      "contribution": "PhAIL 用带正则的加性对数几率模型分离策略能力、任务难度和场次偏差，再按单位实验时间的预期信息增益选择下一批真机试验。 ([arxiv.org](https://arxiv.org/html/2612.16633v1))",
+      "why_read": "能学到在策略与任务没有全部交叉测试、实验预算不均时，如何估计可比较的完成率和置信区间，以及如何决定下一轮测什么。",
+      "limitation": "物理试验来自单一实验室和同类 Franka FR3 工位，多步任务覆盖相对较少；榜单不宜视为跨硬件或长程任务的通用排名。 ([arxiv.org](https://arxiv.org/html/2612.16633v1))",
+      "read_focus": "优先看估计器的压力测试、主动调度如何选择参考策略，以及讨论部分对多步任务覆盖的说明。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 10,
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "abstract_url": "https://arxiv.org/abs/2612.16633v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16633v1",
+      "published": "2026-12-10T12:16:22Z",
+      "updated": "2026-12-10T12:16:22Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}
