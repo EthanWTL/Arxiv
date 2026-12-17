@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-17T07:47:14.241234+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
+  "source_count": 630,
+  "reviewed_candidates": 30,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-16.json",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21347,
+        "input_tokens_details": {
+          "cache_write_tokens": 21344,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21344
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 838,
+        "output_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "total_tokens": 22185
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20949,
+        "input_tokens_details": {
+          "cache_write_tokens": 20946,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20946
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 802,
+        "output_tokens_details": {
+          "reasoning_tokens": 63
+        },
+        "total_tokens": 21751
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22370,
+        "input_tokens_details": {
+          "cache_write_tokens": 22367,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22367
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 696,
+        "output_tokens_details": {
+          "reasoning_tokens": 74
+        },
+        "total_tokens": 23066
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22690,
+        "input_tokens_details": {
+          "cache_write_tokens": 22687,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22687
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 843,
+        "output_tokens_details": {
+          "reasoning_tokens": 147
+        },
+        "total_tokens": 23533
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21347,
+        "input_tokens_details": {
+          "cache_write_tokens": 21344,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21344
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 652,
+        "output_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "total_tokens": 21999
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21598,
+        "input_tokens_details": {
+          "cache_write_tokens": 21595,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21595
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 605,
+        "output_tokens_details": {
+          "reasoning_tokens": 101
+        },
+        "total_tokens": 22203
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21450,
+        "input_tokens_details": {
+          "cache_write_tokens": 21447,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21447
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 643,
+        "output_tokens_details": {
+          "reasoning_tokens": 91
+        },
+        "total_tokens": 22093
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20008,
+        "input_tokens_details": {
+          "cache_write_tokens": 20005,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20005
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 708,
+        "output_tokens_details": {
+          "reasoning_tokens": 94
+        },
+        "total_tokens": 20716
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21251,
+        "input_tokens_details": {
+          "cache_write_tokens": 21248,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21248
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 459,
+        "output_tokens_details": {
+          "reasoning_tokens": 53
+        },
+        "total_tokens": 21710
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21860,
+        "input_tokens_details": {
+          "cache_write_tokens": 21857,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21857
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 600,
+        "output_tokens_details": {
+          "reasoning_tokens": 62
+        },
+        "total_tokens": 22460
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 10803,
+        "input_tokens_details": {
+          "cache_write_tokens": 10800,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10800
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 667,
+        "output_tokens_details": {
+          "reasoning_tokens": 78
+        },
+        "total_tokens": 11470
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 88493,
+        "input_tokens_details": {
+          "cache_write_tokens": 18946,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18946
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 5517,
+        "output_tokens_details": {
+          "reasoning_tokens": 2073
+        },
+        "total_tokens": 94010
+      }
+    }
+  ],
+  "summary": "优先推荐有已核实大厂参与的流式蒸馏、相机控制、动作推理加速和视频后训练。世界模型方向兼顾长程动作预测、数字孪生与真机配对评测。精读重点是拆开三组容易混淆的指标：帧率与响应延迟、局部奖励与整片质量、策略排名与逐次判定一致性。",
+  "papers": [
+    {
+      "id": "2612.27215v1",
+      "topics": [
+        "video-generation",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.27215v1",
+      "affiliation_quote": "Chao Liu Affiliation: NVIDIA",
+      "contribution": "Causal PDD 在单阶段蒸馏中，用因果教师匹配块内去噪轨迹，用双向教师匹配跨块窗口分布，并学习压缩与检索历史 KV。 ([arxiv.org](https://arxiv.org/html/2612.27215v1))",
+      "why_read": "可以学到如何把少步生成和长程记忆分开设计，再用视角重访检验模型是否保留了远处细节。",
+      "limitation": "实时帧率依赖具体学生模型、GPU 数量和解码器；吞吐结果不等于用户动作到首帧的延迟。 ([arxiv.org](https://arxiv.org/html/2612.27215v1))",
+      "read_focus": "先看第 4.1–4.2 节，再读第 5 节的视角重访、推理速度和双教师消融。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.27215v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27215v1",
+      "published": "2026-12-16T18:58:10Z",
+      "updated": "2026-12-16T18:58:10Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.26568v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "Meta Reality Labs",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2612.26568v1",
+      "affiliation_quote": "Meta Reality Labs",
+      "contribution": "InHeRE 只给少量预训练注意力头增加相机射线的值通道，不把相机信息写入注意力 logits，借用已有跨帧对应关系传递相对相机变换。 ([arxiv.org](https://arxiv.org/pdf/2612.26568v1))",
+      "why_read": "能看清几何条件应该注入注意力的哪个位置，以及零初始化怎样保留预训练模型的初始行为。",
+      "limitation": "面向预训练模型微调而非从头训练；需要已知相机模型和支持扩展头维度的注意力内核。 ([arxiv.org](https://arxiv.org/pdf/2612.26568v1))",
+      "read_focus": "第 3.2–3.4 节的值通道与射线坐标系，以及三类生成任务的相机轨迹对比。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 2,
+      "title": "Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers",
+      "abstract_url": "https://arxiv.org/abs/2612.26568v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26568v1",
+      "published": "2026-12-16T13:34:39Z",
+      "updated": "2026-12-16T13:34:39Z",
+      "is_update": false,
+      "priority_companies": [
+        "Meta"
+      ]
+    },
+    {
+      "id": "2612.27170v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "efficiency"
+      ],
+      "organization": "Adobe",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://haodong2000.github.io/L1FT/",
+      "affiliation_quote": "Adobe",
+      "contribution": "L1FT 用示范动作块直接监督单步去噪输出，动作损失采用 L1，并保留原架构和非动作训练目标，不需要教师蒸馏。 ([arxiv.org](https://arxiv.org/html/2612.27170v1))",
+      "why_read": "把直接砍掉采样步数与针对单步输出重新训练分开比较，适合判断动作生成到底是不是控制回路的瓶颈。",
+      "limitation": "真机验证集中在 FastWAM 的动态抓取；最高加速数字排除了 I/O，不能直接当作完整控制链路的加速。 ([arxiv.org](https://arxiv.org/html/2612.27170v1))",
+      "read_focus": "第 3.1–3.2 节的训练目标、表 2 的原生单步对照，以及第 4.5 节的计时口径。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 3,
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "abstract_url": "https://arxiv.org/abs/2612.27170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27170v1",
+      "published": "2026-12-16T18:43:51Z",
+      "updated": "2026-12-16T18:43:51Z",
+      "is_update": false,
+      "priority_companies": [
+        "Adobe"
+      ]
+    },
+    {
+      "id": "2612.26930v1",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2612.26930v1",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "DenseReward 从对齐的短窗口视频比较中学习局部偏好，为时间窗口和空间裁块打分，再分别把时空奖励分配接入 DPO、DiffusionNFT 和奖励加权 DMD。 ([arxiv.org](https://arxiv.org/pdf/2612.26930v1))",
+      "why_read": "能学到如何把整片的好坏反馈定位到具体时段和区域，以及在不同后训练目标里怎样使用这类反馈。",
+      "limitation": "生成器实验集中在 Cosmos 3 Nano；作者报告的综合改进不代表每个子项都改善，DPO 的部分子项相对底模下降。 ([arxiv.org](https://arxiv.org/pdf/2612.26930v1))",
+      "read_focus": "对照三种奖励粒度的消融，再读三种后训练方法如何分配局部权重。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 4,
+      "title": "Improving Video Generation with Learned Dense Rewards",
+      "abstract_url": "https://arxiv.org/abs/2612.26930v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26930v1",
+      "published": "2026-12-16T16:44:51Z",
+      "updated": "2026-12-16T16:44:51Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.26114v1",
+      "topics": [
+        "world-model",
+        "geometry-3d4d",
+        "action-planning"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2612.26114v1",
+      "affiliation_quote": "NVIDIA",
+      "contribution": "Narcissus 用机器人视频和已知几何构建数字孪生，将快速物理仿真与离线路径追踪分开，并用真实机器人日志回校执行器和接触参数。 ([arxiv.org](https://arxiv.org/pdf/2612.26114v1))",
+      "why_read": "提供一条区别于视频扩散的世界建模路线：渲染像不像、接触对不对、策略能不能迁移，需要分别验证。",
+      "limitation": "自动重建受上游跟踪和深度估计精度约束；关键的真机迁移对照集中在同一双臂工作站的拼板任务。 ([arxiv.org](https://arxiv.org/pdf/2612.26114v1))",
+      "read_focus": "第 2.1 节的重建与验证流程，以及第 4.5–4.6 节的真机校准和框架消融。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 5,
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "abstract_url": "https://arxiv.org/abs/2612.26114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26114v1",
+      "published": "2026-12-16T08:09:37Z",
+      "updated": "2026-12-16T08:09:37Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.26047v1",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "阿里巴巴",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.26047v1",
+      "affiliation_quote": "Alibaba",
+      "contribution": "Chain-of-World 将视频编辑拆成预测编辑引发的物理变化、再渲染这些变化两步；同时训练可直接处理短指令的蒸馏编辑器，并构建 CoW-Bench。 ([arxiv.org](https://arxiv.org/html/2612.26047v1))",
+      "why_read": "用相同的短指令和参考变化描述做对照，可以区分收益来自推理器补全了后果，还是编辑器更善于把后果呈现出来。",
+      "limitation": "物理评测覆盖的是 CoW-Bench 所定义的七类编辑后果，不能外推为任意场景中的物理正确性。 ([arxiv.org](https://arxiv.org/html/2612.26047v1))",
+      "read_focus": "第 3.2–3.5 节的候选验证与评分，以及第 4 节的参考 CoW 对照和双模块消融。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 6,
+      "title": "Chain-of-World: Video Editing Where the World Follows the Laws of Physics",
+      "abstract_url": "https://arxiv.org/abs/2612.26047v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26047v1",
+      "published": "2026-12-16T07:23:36Z",
+      "updated": "2026-12-16T07:23:36Z",
+      "is_update": false,
+      "priority_companies": [
+        "Alibaba"
+      ]
+    },
+    {
+      "id": "2608.21839v2",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "腾讯优图实验室",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2608.21839v2",
+      "affiliation_quote": "Tencent Youtu Lab",
+      "contribution": "FIRM-Video 按指令遵循、世界一致性和感知质量构建检查表，逐项核对视频时序证据后再汇总，用于构建奖励模型训练数据和人工评测集。 ([arxiv.org](https://arxiv.org/html/2608.21839v2))",
+      "why_read": "旧稿 v2 更新，不预设有重大新增结果。值得借鉴的是如何把整体印象拆成可核验条目，以及如何用同一候选池测试奖励模型的排序能力。",
+      "limitation": "正文验证了与人评的对齐及候选重排，尚未验证用该奖励直接优化文生视频生成器。 ([arxiv.org](https://arxiv.org/html/2608.21839v2))",
+      "read_focus": "第 3.2–3.4 节的条目设计与人工标注，以及第 4.4 节按评测维度重排的口径。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "FIRM-Video: Check Before You Score for Reliable Text-to-Video Reward Modeling",
+      "abstract_url": "https://arxiv.org/abs/2608.21839v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.21839v2",
+      "published": "2026-08-22T08:21:40Z",
+      "updated": "2026-12-16T06:40:43Z",
+      "is_update": true,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.26425v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "data-evaluation"
+      ],
+      "organization": "蚂蚁集团",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.26425v1",
+      "affiliation_quote": "Yanhong Zeng Affiliation: Ant Group",
+      "contribution": "TwinTrial 将同一起始条件下的真实试验、开环回放和闭环推演配对，分别衡量策略排序、成功率偏差和逐次判定。作者报告，策略排名正确时，模型仍可能把不少真实成功判成失败。 ([arxiv.org](https://arxiv.org/html/2612.26425v1))",
+      "why_read": "如果计划用世界模型筛选机器人策略，这篇给出了比成功率相关系数更有诊断价值的评测做法：看逐次一致性、误判方向和真实重复试验的基准。",
+      "limitation": "核心配对证据来自 Franka DROID 设置；其他机器人本体上的视频保真度结果不能替代逐试验的策略评估验证。 ([arxiv.org](https://arxiv.org/html/2612.26425v1))",
+      "read_focus": "配对协议、表 3 的真实重复试验与闭环对照，以及置信度为何漏掉看起来合理的假失败。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "abstract_url": "https://arxiv.org/abs/2612.26425v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26425v1",
+      "published": "2026-12-16T11:52:18Z",
+      "updated": "2026-12-16T11:52:18Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.25931v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "KAIST",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2612.25931v1",
+      "affiliation_quote": "Jimin Lee KAIST",
+      "contribution": "在四个交互式世界模型上把动作到首个响应帧的时延拆成块边界等待和渲染时间，再用录制输入轨迹分析块长、GPU 分工和动作丢弃之间的权衡。 ([arxiv.org](https://arxiv.org/pdf/2612.25931v1))",
+      "why_read": "适合拿来设计交互服务评测：除了帧率，还应记录动作等多久才生效，以及有多少次输入被下一次动作覆盖。",
+      "limitation": "闭环输入轨迹是根据实测时序推导的，并非在线用户实验；块长与 GPU 的选型结果也受被测架构和硬件约束。 ([arxiv.org](https://arxiv.org/pdf/2612.25931v1))",
+      "read_focus": "第 2.2 节的时延分解、第 4 节的流水线剖析，以及第 5 节的动作轨迹和部署权衡。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "Characterizing Responsiveness in Interactive World Model Serving",
+      "abstract_url": "https://arxiv.org/abs/2612.25931v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25931v1",
+      "published": "2026-12-16T05:25:35Z",
+      "updated": "2026-12-16T05:25:35Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.26939v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "video-generation"
+      ],
+      "organization": "清华大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.26939v1",
+      "affiliation_quote": "THU",
+      "contribution": "EtherWM 用动作条件的潜状态变化预测纠正冻结视频底座的去噪过程，再以短期参考和长期记忆支持分钟级自回归推演。 ([arxiv.org](https://arxiv.org/html/2612.26939v1))",
+      "why_read": "能看到大视频底座如何改造成动作条件世界模型，并把长程画面保真、动作遵循和真机轨迹重排分开检验。",
+      "limitation": "主要的定量真机重排对照使用同一策略，在 Franka 上比较两项任务；不能把长程视频指标直接解释为通用闭环控制收益。 ([arxiv.org](https://arxiv.org/html/2612.26939v1))",
+      "read_focus": "第 3.2–3.4 节的状态转移、去噪修正和记忆；对照第 4.5、4.7、4.9 节。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 10,
+      "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+      "abstract_url": "https://arxiv.org/abs/2612.26939v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26939v1",
+      "published": "2026-12-16T16:49:08Z",
+      "updated": "2026-12-16T16:49:08Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}
