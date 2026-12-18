@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-18T07:08:19.938672+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
+  "source_count": 786,
+  "reviewed_candidates": 30,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-17.json",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21125,
+        "input_tokens_details": {
+          "cache_write_tokens": 21122,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21122
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 833,
+        "output_tokens_details": {
+          "reasoning_tokens": 126
+        },
+        "total_tokens": 21958
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21638,
+        "input_tokens_details": {
+          "cache_write_tokens": 21635,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21635
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 900,
+        "output_tokens_details": {
+          "reasoning_tokens": 220
+        },
+        "total_tokens": 22538
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21858,
+        "input_tokens_details": {
+          "cache_write_tokens": 21855,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21855
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 825,
+        "output_tokens_details": {
+          "reasoning_tokens": 97
+        },
+        "total_tokens": 22683
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21214,
+        "input_tokens_details": {
+          "cache_write_tokens": 21211,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21211
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 785,
+        "output_tokens_details": {
+          "reasoning_tokens": 57
+        },
+        "total_tokens": 21999
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21822,
+        "input_tokens_details": {
+          "cache_write_tokens": 21819,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21819
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 737,
+        "output_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "total_tokens": 22559
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22182,
+        "input_tokens_details": {
+          "cache_write_tokens": 22179,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22179
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 524,
+        "output_tokens_details": {
+          "reasoning_tokens": 76
+        },
+        "total_tokens": 22706
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21642,
+        "input_tokens_details": {
+          "cache_write_tokens": 21639,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21639
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 584,
+        "output_tokens_details": {
+          "reasoning_tokens": 78
+        },
+        "total_tokens": 22226
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22639,
+        "input_tokens_details": {
+          "cache_write_tokens": 22636,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22636
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 518,
+        "output_tokens_details": {
+          "reasoning_tokens": 140
+        },
+        "total_tokens": 23157
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21943,
+        "input_tokens_details": {
+          "cache_write_tokens": 21940,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21940
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 633,
+        "output_tokens_details": {
+          "reasoning_tokens": 85
+        },
+        "total_tokens": 22576
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22187,
+        "input_tokens_details": {
+          "cache_write_tokens": 22184,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22184
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 638,
+        "output_tokens_details": {
+          "reasoning_tokens": 92
+        },
+        "total_tokens": 22825
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20853,
+        "input_tokens_details": {
+          "cache_write_tokens": 20850,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20850
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 671,
+        "output_tokens_details": {
+          "reasoning_tokens": 105
+        },
+        "total_tokens": 21524
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22030,
+        "input_tokens_details": {
+          "cache_write_tokens": 22027,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22027
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 637,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 22667
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21232,
+        "input_tokens_details": {
+          "cache_write_tokens": 21229,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21229
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 785,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 22017
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 2673,
+        "input_tokens_details": {
+          "cache_write_tokens": 2670,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2670
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 455,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 3128
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 94171,
+        "input_tokens_details": {
+          "cache_write_tokens": 18533,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18533
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 5849,
+        "output_tokens_details": {
+          "reasoning_tokens": 2286
+        },
+        "total_tokens": 100020
+      }
+    }
+  ],
+  "summary": "优先精读已核实有字节跳动、京东和阿里巴巴参与的三条路线：把视频计划落到机器人闭环控制、按去噪难度分配计算、用可定位的物理奖励改进视频生成。再将 COMET 与 LotusTea-Bench 对照阅读：前者研究重访时的空间一致性，后者检验交互改变后的物体状态是否被记住。其余选读覆盖跨具身流式生成、4D 预测、动作数据覆盖与潜空间设计。",
+  "papers": [
+    {
+      "id": "2612.19032v2",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "action-planning"
+      ],
+      "organization": "ByteDance Seed",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.19032v2",
+      "affiliation_quote": "ByteDance Seed",
+      "contribution": "Visual Thought Action Model（VTA）按语义子任务生成视频计划，再由逆动力学模型将计划压缩为动作记忆，供视觉—语言—动作执行器进行高频闭环控制。 ([arxiv.org](https://arxiv.org/html/2612.19032v2))",
+      "why_read": "能学到如何让低频视频规划与高频机器人反馈各司其职，而不是逐帧照搬生成视频。这是旧稿的 v2 更新，按当前正文推荐，不假定有重大新增结果。",
+      "limitation": "视频计划不能完整表达接触力、摩擦或遮挡状态；真机泛化评测覆盖五项未见任务，对照方法的试验次数也不完全相同。 ([arxiv.org](https://arxiv.org/html/2612.19032v2))",
+      "read_focus": "先读 III-A、III-D、III-E，追踪计划如何变成可执行的动作记忆；再读 V-A 和 V-D 的真机协议与结果。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "abstract_url": "https://arxiv.org/abs/2612.19032v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.19032v2",
+      "published": "2026-12-11T18:59:17Z",
+      "updated": "2026-12-17T11:40:57Z",
+      "is_update": true,
+      "priority_companies": [
+        "ByteDance"
+      ]
+    },
+    {
+      "id": "2612.28916v1",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "阿里巴巴（Token Foundry）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28916",
+      "affiliation_quote": "Token Foundry, Alibaba",
+      "contribution": "Phy-Judger 训练视觉语言奖励模型先定位物理违例出现的时间和区域，再分维度评分；提示词改写器与视频生成器利用同一批生成样本进行在线强化学习。 ([arxiv.org](https://arxiv.org/html/2612.28916))",
+      "why_read": "能学到如何把笼统的物理合理性拆成可标注的画面证据和可优化的奖励，并用消融区分提示改写与生成器训练的作用。",
+      "limitation": "联合训练只检验了两个生成器，其中仅 MiniMax-H3 同时做了训练前后的 PhyWorldBench 和人工评估；先生成解释再打分也会增加奖励调用成本。 ([arxiv.org](https://arxiv.org/html/2612.28916))",
+      "read_focus": "读第 4.1–4.3 节的偏好对构造、违例定位和分维度优势归一化，再看第 5.2 节及附录 D 的对照。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 2,
+      "title": "Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL",
+      "abstract_url": "https://arxiv.org/abs/2612.28916v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28916v1",
+      "published": "2026-12-17T15:25:46Z",
+      "updated": "2026-12-17T15:25:46Z",
+      "is_update": false,
+      "priority_companies": [
+        "Alibaba"
+      ]
+    },
+    {
+      "id": "2612.28061v1",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "京东（Joy Future Academy）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28061v1",
+      "affiliation_quote": "Joy Future Academy, JD",
+      "contribution": "GenLoop 用多出口蒸馏训练可重复执行中间层的视频 DiT，再用自回归路由器根据当前生成状态及去噪历史选择每一步的循环深度。 ([arxiv.org](https://arxiv.org/html/2612.28061v1))",
+      "why_read": "能学到怎样把去噪计算量的分配写成序列决策问题，以及如何用质量—延迟曲线判断自适应路由是否值得。",
+      "limitation": "作者报告的延迟优势是相对固定深度循环；相比微调后的 Wan2.2-5B，GenLoop 提升了评测质量，但仍增加了计算和延迟。 ([arxiv.org](https://arxiv.org/html/2612.28061v1))",
+      "read_focus": "先看第 3 节的多出口蒸馏和两阶段路由训练，再对照第 4.2 节的延迟表与质量—延迟曲线。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 3,
+      "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.28061v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28061v1",
+      "published": "2026-12-17T07:08:23Z",
+      "updated": "2026-12-17T07:08:23Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28018v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "video-generation"
+      ],
+      "organization": "美图（MT Lab）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28018v1",
+      "affiliation_quote": "MT Lab, Meitu Inc.",
+      "contribution": "COMET 将历史观测的几何特征聚合成多个记忆槽，按目标相机与动作预测目标视角的记忆，再经记忆注意力注入视频 DiT。 ([arxiv.org](https://arxiv.org/html/2612.28018v1))",
+      "why_read": "能学到怎样给重访生成提供结构化空间记忆，以及怎样通过消融区分几何特征本身和记忆组织方式的贡献。 ([arxiv.org](https://arxiv.org/html/2612.28018v1))",
+      "limitation": "记忆槽与具体物体或持久 3D 结构的对应仍是隐式的；重访画面一致不等于正确保留了交互改写后的物体状态。 ([arxiv.org](https://arxiv.org/html/2612.28018v1))",
+      "read_focus": "先读第 3.2–3.3 节的记忆槽与目标视角预测，再看第 4.4 节消融和第 10 节重访分析。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 4,
+      "title": "COMET: Compositional Memory for Temporally Consistent World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.28018v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28018v1",
+      "published": "2026-12-17T06:35:30Z",
+      "updated": "2026-12-17T06:35:30Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28941v1",
+      "topics": [
+        "world-model",
+        "interactive-streaming",
+        "data-evaluation"
+      ],
+      "organization": "EvoPhys AI",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28941v1",
+      "affiliation_quote": "EvoPhys AI",
+      "contribution": "LotusTea-Bench 测试物体再次显露时，视频世界模型能否恢复交互留下的最新状态。评测先检查目标是否可见、揭示动作是否合理，再核对物体清单、外观和空间关系。 ([arxiv.org](https://arxiv.org/html/2612.28941v1))",
+      "why_read": "能学到如何把「模型没做对揭示动作」与「看见了却记错状态」分开诊断，避免把两类失败都归因于记忆。",
+      "limitation": "总分同时受门控通过率和通过后的恢复质量影响；门控通过样本少时，条件分数也不宜过度解读。 ([arxiv.org](https://arxiv.org/html/2612.28941v1))",
+      "read_focus": "先读第 3.4 节的两阶段评分，再对照第 4.2–4.3 节的总体分、门控通过率和通过后记忆分。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 5,
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.28941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28941v1",
+      "published": "2026-12-17T15:34:41Z",
+      "updated": "2026-12-17T15:34:41Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28870v1",
+      "topics": [
+        "world-model",
+        "geometry-3d4d",
+        "action-planning"
+      ],
+      "organization": "Stability AI",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28870v1",
+      "affiliation_quote": "Stability AI",
+      "contribution": "PhyState 在经 4D 感知监督适配的视觉潜空间中预测未来，直接解码 3D 点轨迹、速度与碰撞，而不是先生成 RGB 视频再提取这些量。 ([arxiv.org](https://arxiv.org/html/2612.28870v1))",
+      "why_read": "能学到如何分别检验编码器的感知能力和预测能力，以及怎样把预测的 3D 点流接入模型预测控制。",
+      "limitation": "真机绳索控制每种模型只做了十次试验；由于数据不足，机器人实验未启用速度与碰撞预测。 ([arxiv.org](https://arxiv.org/html/2612.28870v1))",
+      "read_focus": "看第 3 节的潜状态与点查询接口、第 4.1 节的编码器和监督对照，以及第 4.2.2 节的绳索控制。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 6,
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.28870v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28870v1",
+      "published": "2026-12-17T15:03:22Z",
+      "updated": "2026-12-17T15:03:22Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28590v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "机构待核实",
+      "organization_kind": "unknown",
+      "affiliation_verified": false,
+      "affiliation_source": "",
+      "affiliation_quote": "",
+      "contribution": "RoboForcing 将人手和机器人夹爪动作投影为图像平面的关键点轨迹，并结合块因果训练、一致性蒸馏和自生成轨迹上的再训练，构建少步流式视频预测器。 ([arxiv.org](https://arxiv.org/html/2612.28590v1))",
+      "why_read": "能学到如何用共享的二维动作接口混合不同具身的数据，以及怎样让流式模型在训练中接触自己生成的历史。",
+      "limitation": "主要定量预测协议使用约 3.3 秒的片段和已知相机参数；短片段里的动作跟随与画质结果不能证明长时闭环规划可靠。 ([arxiv.org](https://arxiv.org/html/2612.28590v1))",
+      "read_focus": "先看第 3.1–3.2 节的动作与相机输入，再对比一致性蒸馏和自生成轨迹训练各自的实验结果。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "abstract_url": "https://arxiv.org/abs/2612.28590v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28590v1",
+      "published": "2026-12-17T13:00:36Z",
+      "updated": "2026-12-17T13:00:36Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28528v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "data-evaluation"
+      ],
+      "organization": "清华大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/pdf/2612.28528v1",
+      "affiliation_quote": "Department of Automation, Tsinghua University",
+      "contribution": "A²-JEPA 在采集时扰动专家指令以覆盖不同动作后果，在训练时用逆动力学预测实际执行的动作，让潜表示保留与控制有关的信息。 ([arxiv.org](https://arxiv.org/pdf/2612.28528v1))",
+      "why_read": "能学到如何设计数据对照，判断规划失败是因为模型没见过替代动作的后果，还是因为规划器没找到合适的动作。",
+      "limitation": "主要证据来自七项 Meta-World 任务；作者还报告，开环数据来源在部分难抓取任务上不及闭环动作扰动，并会损害原目标表现。 ([arxiv.org](https://arxiv.org/html/2612.28528v1))",
+      "read_focus": "读第 3.2–3.4 节的专家数据局限、动作扰动和反推目标，再看第 5.1–5.2 节的动作敏感性与数据覆盖消融。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.28528v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28528v1",
+      "published": "2026-12-17T12:24:06Z",
+      "updated": "2026-12-17T12:24:06Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28335v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "action-planning"
+      ],
+      "organization": "佐治亚理工学院",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28335v1",
+      "affiliation_quote": "Georgia Institute of Technology",
+      "contribution": "CAT 用动作条件下的潜状态预测损失适配视频分词器，再冻结编码器、重拟合解码器；对照实验固定世界模型与训练预算，以区分预测监督和普通领域适配的作用。 ([arxiv.org](https://arxiv.org/html/2612.28335v1))",
+      "why_read": "能学到如何验证单帧重建质量与多步预测质量是否脱钩，以及为何应先建立等预算的重建适配基线。",
+      "limitation": "附加收益主要见于动作直接驱动的场景；分布外测试中，适配分词器相对原始 SD-VAE 的优势大多缩小，排序也随环境变化。 ([arxiv.org](https://arxiv.org/html/2612.28335v1))",
+      "read_focus": "看第 3.2–3.5 节的对照设计、第 5.1 节的收益归因和第 5.4 节的运动坍缩诊断。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+      "abstract_url": "https://arxiv.org/abs/2612.28335v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28335v1",
+      "published": "2026-12-17T10:20:36Z",
+      "updated": "2026-12-17T10:20:36Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.28024v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "LG AI Research",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.28024v1",
+      "affiliation_quote": "LG AI Research",
+      "contribution": "SeeMo 用可训练的双向注意力桥连接冻结的视频生成器与 3D 人体运动生成器，统一由人体运动生成第一视角视频和由第一视角视频重建人体运动。 ([arxiv.org](https://arxiv.org/html/2612.28024v1))",
+      "why_read": "能学到怎样在不重训两个生成主干的情况下建立双向跨模态条件接口，并用局部时间分组对齐两种模态。",
+      "limitation": "佩戴者的动作不能确定其他人物的行为；镜头转向首帧未见区域时，生成内容也可能与真实场景不符。 ([arxiv.org](https://arxiv.org/html/2612.28024v1))",
+      "read_focus": "看第 4.2 节的双向桥接与时间分组注意力，再看第 5.3 节的任务统一消融和第 12 节的失败案例。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 10,
+      "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+      "abstract_url": "https://arxiv.org/abs/2612.28024v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28024v1",
+      "published": "2026-12-17T06:40:49Z",
+      "updated": "2026-12-17T06:40:49Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}
