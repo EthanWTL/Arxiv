@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-22T07:57:26.381949+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
+  "source_count": 441,
+  "reviewed_candidates": 30,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-21.json",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20524,
+        "input_tokens_details": {
+          "cache_write_tokens": 20521,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20521
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 656,
+        "output_tokens_details": {
+          "reasoning_tokens": 44
+        },
+        "total_tokens": 21180
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21114,
+        "input_tokens_details": {
+          "cache_write_tokens": 21111,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21111
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 793,
+        "output_tokens_details": {
+          "reasoning_tokens": 87
+        },
+        "total_tokens": 21907
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22451,
+        "input_tokens_details": {
+          "cache_write_tokens": 22448,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22448
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 787,
+        "output_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "total_tokens": 23238
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21836,
+        "input_tokens_details": {
+          "cache_write_tokens": 21833,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21833
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 841,
+        "output_tokens_details": {
+          "reasoning_tokens": 100
+        },
+        "total_tokens": 22677
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21623,
+        "input_tokens_details": {
+          "cache_write_tokens": 21620,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21620
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 478,
+        "output_tokens_details": {
+          "reasoning_tokens": 71
+        },
+        "total_tokens": 22101
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 22021,
+        "input_tokens_details": {
+          "cache_write_tokens": 22018,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22018
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 601,
+        "output_tokens_details": {
+          "reasoning_tokens": 75
+        },
+        "total_tokens": 22622
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20283,
+        "input_tokens_details": {
+          "cache_write_tokens": 20280,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20280
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 653,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 20936
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 7664,
+        "input_tokens_details": {
+          "cache_write_tokens": 7661,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7661
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 521,
+        "output_tokens_details": {
+          "reasoning_tokens": 61
+        },
+        "total_tokens": 8185
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 103908,
+        "input_tokens_details": {
+          "cache_write_tokens": 19009,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 19009
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 6141,
+        "output_tokens_details": {
+          "reasoning_tokens": 2464
+        },
+        "total_tokens": 110049
+      }
+    }
+  ],
+  "summary": "优先推荐已核实有腾讯、快手可灵和 NVIDIA 参与的工作，再补入交互视频记忆、机器人策略后训练、流式推理和音视频联合生成。五篇精读分别回答怎样构建可编辑的世界、怎样控制视频编辑、预测特征是否有用、旧场景怎样被记住，以及想象轨迹怎样改进策略。旧稿按本版的阅读价值入选，不把版本更新视为新增成果。",
+  "papers": [
+    {
+      "id": "2612.34622v1",
+      "topics": [
+        "world-model",
+        "geometry-3d4d",
+        "interactive-streaming"
+      ],
+      "organization": "腾讯",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34622v1",
+      "affiliation_quote": "Tencent",
+      "contribution": "Hy-World 3 将全景与新视角生成、3D Gaussian Splatting 重建和代理辅助场景编辑串成一条流程，使同一场景可用于探索、局部编辑和资产替换。 ([arxiv.org](https://arxiv.org/html/2612.34622v1))",
+      "why_read": "适合学习如何把生成视图用作外观参考，而不是直接当成像素级真值拟合，从而减轻跨视角冲突带来的重影。 ([arxiv.org](https://arxiv.org/html/2612.34622v1))",
+      "limitation": "可探索性和视觉几何质量的人工评分不能证明场景具备准确的物理动力学。 ([arxiv.org](https://arxiv.org/html/2612.34622v1))",
+      "read_focus": "先读第 2.2 节的 3DGS 优化及图 3，再读第 3.2 节的评估维度和第 4.4 节的交互探索。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.34622v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34622v1",
+      "published": "2026-12-21T12:07:35Z",
+      "updated": "2026-12-21T12:07:35Z",
+      "is_update": false,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.34715v1",
+      "topics": [
+        "world-model",
+        "data-evaluation"
+      ],
+      "organization": "NVIDIA",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34715v1",
+      "affiliation_quote": "Wenhao Ding Affiliation: NVIDIA",
+      "contribution": "在只提供事发前画面的条件下，将世界模型的未来潜特征接入视觉语言模型。作者报告，所测九种组合的 F1 均高于各自仅用历史画面的基线。 ([arxiv.org](https://arxiv.org/html/2612.34715v1))",
+      "why_read": "可以借鉴它如何用配对基线衡量预测特征的增益，并比较直接拼接潜令牌与先解码图像再输入的两种接口。 ([arxiv.org](https://arxiv.org/html/2612.34715v1))",
+      "limitation": "这是离线风险判别，不是闭环驾驶安全验证。作者还报告了精确率上升但召回率下降的情形，不能只看 F1。 ([arxiv.org](https://arxiv.org/html/2612.34715v1))",
+      "read_focus": "先读第 3.3–3.4 节和第 4.2–4.3 节，核对观测截断与跨数据集协议；再看第 4.5 节的接口比较。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 2,
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "abstract_url": "https://arxiv.org/abs/2612.34715v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34715v1",
+      "published": "2026-12-21T12:57:26Z",
+      "updated": "2026-12-21T12:57:26Z",
+      "is_update": false,
+      "priority_companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "2612.10888v2",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d",
+        "efficiency"
+      ],
+      "organization": "快手可灵（Kling AI Research）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.10888v2",
+      "affiliation_quote": "Kling AI Research",
+      "contribution": "ProxyEditor 用可执行的局部 3D 代理表示编辑引起的结构变化，再将代理视频交给生成器渲染，避免为每次编辑重建完整场景。 ([arxiv.org](https://arxiv.org/html/2612.10888v2))",
+      "why_read": "旧稿 v2；值得看的是如何把时序和几何规划从像素合成中拆出来，以及如何用同底座、同数据的无代理对照检查代理的作用，不把改版视为新增结果。 ([arxiv.org](https://arxiv.org/html/2612.10888v2))",
+      "limitation": "局部代理的成本比较不是端到端编辑延迟；跨任务迁移也应限定在论文测试的编辑类别与底座。 ([arxiv.org](https://arxiv.org/html/2612.10888v2))",
+      "read_focus": "优先读第 2.2 节的计划、编译、验证与修补，再对照第 3.3–3.4 节的无代理基线、完整场景代理和跨底座实验。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 3,
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "abstract_url": "https://arxiv.org/abs/2612.10888v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.10888v2",
+      "published": "2026-12-07T11:47:50Z",
+      "updated": "2026-12-21T07:02:03Z",
+      "is_update": true,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.34122v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "interactive-streaming"
+      ],
+      "organization": "Stepfun（阶跃星辰）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34122v1",
+      "affiliation_quote": "Affiliation: Stepfun",
+      "contribution": "WorldState 将循环记忆的擦除与写入解耦，把历史按时间隔离成数量对数增长的状态，再按当前生成上下文选择读取。 ([arxiv.org](https://arxiv.org/html/2612.34122v1))",
+      "why_read": "同容量单状态对照能帮助区分重访改善是来自更大的记忆，还是来自时间隔离和选择性读取。 ([arxiv.org](https://arxiv.org/html/2612.34122v1))",
+      "limitation": "作者报告重访距离增加时，各方法的表现仍会下降；相机闭环重访也不等于动态物体状态能长期保持。 ([arxiv.org](https://arxiv.org/html/2612.34122v1))",
+      "read_focus": "先看历史状态何时停止擦写、为何保留衰减，再读图 3 的长度扩展实验和表 4–5 的路由及容量消融。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 4,
+      "title": "WorldState: Scalable Implicit Memory for Interactive Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.34122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34122v1",
+      "published": "2026-12-21T06:30:26Z",
+      "updated": "2026-12-21T06:30:26Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.34257v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "efficiency"
+      ],
+      "organization": "Cirquar Technologies",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34257v1",
+      "affiliation_quote": "Cirquar Technologies",
+      "contribution": "Rehearsal 把分布式想象轨迹生成接入离线策略后训练；RIMPO 用动作条件世界模型 Saros 从关键决策点分支生成短轨迹，再按任务细则评估进展。 ([arxiv.org](https://arxiv.org/html/2612.34257v1))",
+      "why_read": "可以学到怎样从同一批离线经验中探索示范之外的动作，也可以借鉴固定任务分布、逐档增加轨迹量的扩展实验。 ([arxiv.org](https://arxiv.org/html/2612.34257v1))",
+      "limitation": "规模实验覆盖论文选定的三种机器人本体和操作任务；不能据此外推到任意新本体，也不能把全部提升归因于世界模型本身。 ([arxiv.org](https://arxiv.org/html/2612.34257v1))",
+      "read_focus": "先读第 4–5 节的任务细则奖励、分支起点和短轨迹，再看第 6.4–6.5 节的基线及数据扩展实验。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 5,
+      "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+      "abstract_url": "https://arxiv.org/abs/2612.34257v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34257v1",
+      "published": "2026-12-21T08:12:24Z",
+      "updated": "2026-12-21T08:12:24Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2605.09681v2",
+      "topics": [
+        "video-generation",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "Video Rebirth",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://zju-jiyicheng.github.io/Forcing-KV-Page/",
+      "affiliation_quote": "Video Rebirth",
+      "contribution": "Forcing-KV 按注意力头的功能压缩自回归视频扩散缓存：静态头保留块间过渡锚点，动态头按历史片段相似度裁剪。 ([zju-jiyicheng.github.io](https://zju-jiyicheng.github.io/Forcing-KV-Page/))",
+      "why_read": "旧稿 v2；值得看的是消融如何区分块间断裂和运动减弱这两种压缩副作用，不以版本号推定有重大新增结果。 ([arxiv.org](https://arxiv.org/html/2605.09681))",
+      "limitation": "作者报告的部分吞吐和响应延迟只计扩散 Transformer，不含 VAE 解码；部署收益还取决于分辨率、窗口和批量。 ([arxiv.org](https://arxiv.org/html/2605.09681))",
+      "read_focus": "看第 3 节的头分类和裁剪规则、第 4.3–4.4 节的服务实验与消融，以及附录 J 的端到端耗时拆分。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 6,
+      "title": "Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion",
+      "abstract_url": "https://arxiv.org/abs/2605.09681v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.09681v2",
+      "published": "2026-05-10T17:59:21Z",
+      "updated": "2026-12-21T11:15:38Z",
+      "is_update": true,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.34078v1",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "上海交通大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34078v1",
+      "affiliation_quote": "Shanghai Jiao Tong University",
+      "contribution": "DragAV 将同一运动轨迹分别编码为视频侧的压缩记忆令牌和音频帧率下的运动学令牌，并分别评估画面轨迹跟随与声音事件时序。 ([arxiv.org](https://arxiv.org/html/2612.34078v1))",
+      "why_read": "作者的消融将两种误差分开：去掉音频侧运动学令牌主要损害声音同步，去掉轨迹对应损失主要损害画面跟随。 ([arxiv.org](https://arxiv.org/html/2612.34078v1))",
+      "limitation": "评测重点是可见运动产生的声音，不应外推到对白、配乐或画外声的同步控制。 ([arxiv.org](https://arxiv.org/html/2612.34078v1))",
+      "read_focus": "先读第 3.2–3.3 节的两路条件，再看第 5 节的时序指标和表 3 的消融。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+      "abstract_url": "https://arxiv.org/abs/2612.34078v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34078v1",
+      "published": "2026-12-21T05:52:06Z",
+      "updated": "2026-12-21T05:52:06Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.34143v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "小米（MiLM Plus）",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34143v1",
+      "affiliation_quote": "MiLM Plus, Xiaomi Inc.",
+      "contribution": "KinePart 从单目点轨迹发现分块刚性部件，将连续三维运动投影为视频扩散的控制图，从而分别指定相机轨迹和部件动作。 ([arxiv.org](https://arxiv.org/html/2612.34143v1))",
+      "why_read": "适合学习怎样把连续三维轨迹变成可直接编辑的控制条件，例如冻结某个部件、放大动作或调整动作节奏。 ([arxiv.org](https://arxiv.org/html/2612.34143v1))",
+      "limitation": "分块刚性难以刻画布料细褶等连续形变；几何条件本身也不保证接触或避碰。 ([arxiv.org](https://arxiv.org/html/2612.34143v1))",
+      "read_focus": "看第 3.2–3.4 节的部件发现、轨迹拟合和控制图，再读第 5.3 节的编辑示例与附录 H 的失败案例。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.34143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34143v1",
+      "published": "2026-12-21T06:45:27Z",
+      "updated": "2026-12-21T06:45:27Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2608.05948v2",
+      "topics": [
+        "world-model",
+        "data-evaluation"
+      ],
+      "organization": "机构待核实",
+      "organization_kind": "unknown",
+      "affiliation_verified": false,
+      "affiliation_source": "",
+      "affiliation_quote": "",
+      "contribution": "GAUGE 用受控实测轨迹、校准物理参数和测量不确定性，对物理引擎和视频世界模型分别评测，区分运动形式是否正确与物理量是否正确。 ([arxiv.org](https://arxiv.org/html/2608.05948))",
+      "why_read": "旧稿 v2；值得借鉴的是怎样设计诊断指标，识别轨迹曲线看起来合理、加速度或动量传递却不对的模型，不把版本更新当作成果增量。 ([arxiv.org](https://arxiv.org/html/2608.05948))",
+      "limitation": "视频评测只覆盖五类刚体任务；单目跟踪不能把深度漂移与其他生成误差完全分开。 ([arxiv.org](https://arxiv.org/html/2608.05948))",
+      "read_focus": "对照两条评测轨道，优先看附录 C 的落球加速度与牛顿摆动量传递，注意轨迹拟合和参数估计的区别。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2608.05948v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.05948v2",
+      "published": "2026-08-06T12:19:38Z",
+      "updated": "2026-12-21T10:33:03Z",
+      "is_update": true,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.34071v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "video-generation",
+        "geometry-3d4d"
+      ],
+      "organization": "南洋理工大学 S-Lab",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.34071v1",
+      "affiliation_quote": "S-Lab, Nanyang Technological University",
+      "contribution": "CoSiT 先从现实观测构建可模拟的 3D 场景，再用物理代理视频驱动扩散渲染，最后把模拟试错记录作为固定策略的真机执行上下文。 ([arxiv.org](https://arxiv.org/html/2612.34071v1))",
+      "why_read": "提供了一条不更新策略权重也能利用模拟试错的路线；固定策略、只替换记录来源的实验有助于分辨上下文本身的价值。 ([arxiv.org](https://arxiv.org/html/2612.34071v1))",
+      "limitation": "真机迁移只覆盖四项任务，每项任务每种条件仅部署一次，仍不足以估计收益的稳定性。 ([arxiv.org](https://arxiv.org/html/2612.34071v1))",
+      "read_focus": "先读第 4.3 节和第 5.3 节的记录迁移协议，再看第 5.4 节中只显示机器人运动与同时显示物体交互的代理对照。",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 10,
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "abstract_url": "https://arxiv.org/abs/2612.34071v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34071v1",
+      "published": "2026-12-21T05:38:17Z",
+      "updated": "2026-12-21T05:38:17Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}
