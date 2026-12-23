@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-23T07:58:26.777146+00:00",
+  "generator": "Responses API · gpt-6.2-sol",
+  "source_count": 746,
+  "reviewed_candidates": 30,
+  "data_source": "https://github.com/EthanWTL/Arxiv/blob/main/paper_json/2026-12-22.json",
+  "coverage_note": "基于仓库当天已有归档；数据覆盖范围取决于抓取配置，空档不代表没有新论文。",
+  "usage": [
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21338,
+        "input_tokens_details": {
+          "cache_write_tokens": 21335,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21335
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 733,
+        "output_tokens_details": {
+          "reasoning_tokens": 45
+        },
+        "total_tokens": 22071
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21210,
+        "input_tokens_details": {
+          "cache_write_tokens": 21207,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21207
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 780,
+        "output_tokens_details": {
+          "reasoning_tokens": 97
+        },
+        "total_tokens": 21990
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21491,
+        "input_tokens_details": {
+          "cache_write_tokens": 21488,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21488
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 740,
+        "output_tokens_details": {
+          "reasoning_tokens": 78
+        },
+        "total_tokens": 22231
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21595,
+        "input_tokens_details": {
+          "cache_write_tokens": 21592,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21592
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 744,
+        "output_tokens_details": {
+          "reasoning_tokens": 100
+        },
+        "total_tokens": 22339
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21939,
+        "input_tokens_details": {
+          "cache_write_tokens": 21936,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21936
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 724,
+        "output_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "total_tokens": 22663
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20758,
+        "input_tokens_details": {
+          "cache_write_tokens": 20755,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20755
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 656,
+        "output_tokens_details": {
+          "reasoning_tokens": 67
+        },
+        "total_tokens": 21414
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20534,
+        "input_tokens_details": {
+          "cache_write_tokens": 20531,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20531
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 687,
+        "output_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "total_tokens": 21221
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21563,
+        "input_tokens_details": {
+          "cache_write_tokens": 21560,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21560
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 681,
+        "output_tokens_details": {
+          "reasoning_tokens": 98
+        },
+        "total_tokens": 22244
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20826,
+        "input_tokens_details": {
+          "cache_write_tokens": 20823,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20823
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 588,
+        "output_tokens_details": {
+          "reasoning_tokens": 102
+        },
+        "total_tokens": 21414
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21089,
+        "input_tokens_details": {
+          "cache_write_tokens": 21086,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21086
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 608,
+        "output_tokens_details": {
+          "reasoning_tokens": 103
+        },
+        "total_tokens": 21697
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 20507,
+        "input_tokens_details": {
+          "cache_write_tokens": 20504,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20504
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 716,
+        "output_tokens_details": {
+          "reasoning_tokens": 98
+        },
+        "total_tokens": 21223
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 21635,
+        "input_tokens_details": {
+          "cache_write_tokens": 21632,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 21632
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 798,
+        "output_tokens_details": {
+          "reasoning_tokens": 62
+        },
+        "total_tokens": 22433
+      }
+    },
+    {
+      "stage": "screen",
+      "usage": {
+        "input_tokens": 9385,
+        "input_tokens_details": {
+          "cache_write_tokens": 9382,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9382
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 515,
+        "output_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "total_tokens": 9900
+      }
+    },
+    {
+      "stage": "rank",
+      "usage": {
+        "input_tokens": 82443,
+        "input_tokens_details": {
+          "cache_write_tokens": 18605,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18605
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 5819,
+        "output_tokens_details": {
+          "reasoning_tokens": 2063
+        },
+        "total_tokens": 88262
+      }
+    }
+  ],
+  "summary": "主线是视频世界模型如何存储历史、在重访时恢复场景，以及如何让离开视野的状态继续演化。精读优先比较学习式记忆、显式 4D 记忆和时空检索，再看接触驱动的音视频同步与面向机器人动作的预测表征。流式擦除、透明视频、动作蒸馏和生成式强化学习系统按需选读；版本更新不单独视为新增成果。",
+  "papers": [
+    {
+      "id": "2612.36761v1",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "Google DeepMind",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.36761v1",
+      "affiliation_quote": "Google DeepMind",
+      "contribution": "把历史视频块压缩成学习式记忆条目，以记录位姿和时间的轻量索引先做筛选，再解码固定数量的相关条目作为生成条件。 ([arxiv.org](https://arxiv.org/html/2612.36761v1))",
+      "why_read": "能学到如何把不断增长的历史档案与固定的生成上下文预算分开设计。",
+      "limitation": "依赖准确的相机位姿，索引打分仍随档案规模线性增长。近两小时实验检验的是从多段观测组成的档案中检索，不是连续自回归生成近两小时。 ([arxiv.org](https://arxiv.org/html/2612.36761v1))",
+      "read_focus": "先看第 3 节的写入器和稀疏检索，再对照 §4.3 长历史检索与 §4.4 端到端生成的不同实验口径。",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 1,
+      "title": "Learning a Spatial Memory Codec for Video World Models",
+      "abstract_url": "https://arxiv.org/abs/2612.36761v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36761v1",
+      "published": "2026-12-22T10:51:36Z",
+      "updated": "2026-12-22T10:51:36Z",
+      "is_update": false,
+      "priority_companies": [
+        "Google / DeepMind"
+      ]
+    },
+    {
+      "id": "2612.36479v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d",
+        "interactive-streaming"
+      ],
+      "organization": "腾讯",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.36479v1",
+      "affiliation_quote": "Robotics X, Tencent",
+      "contribution": "VoxelMem 用 4D 体素同时承载运动控制和场景记忆：局部外观随体素传播，全局历史帧按目标体素覆盖范围检索；另将双向模型蒸馏为因果流式版本。 ([arxiv.org](https://arxiv.org/html/2612.36479v1))",
+      "why_read": "适合与学习式记忆对读：显式几何不仅用于找回历史，还可以直接指定物体和部件的运动。",
+      "limitation": "透明表面可能把前景记忆和透出的背景混在一起；体素合并也不会显式传播接触引起的染色等外观变化。 ([arxiv.org](https://arxiv.org/html/2612.36479v1))",
+      "read_focus": "看局部外观传播和全局帧检索如何配合，重点读 §5.4 双记忆消融及附录中同位姿、不同位姿重访的设置。 ([arxiv.org](https://arxiv.org/html/2612.36479v1))",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 2,
+      "title": "VoxelMem: video generation with 4D voxel control and memory",
+      "abstract_url": "https://arxiv.org/abs/2612.36479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36479v1",
+      "published": "2026-12-22T07:48:44Z",
+      "updated": "2026-12-22T07:48:44Z",
+      "is_update": false,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.31529v2",
+      "topics": [
+        "world-model",
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "Adobe Research",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.31529v2",
+      "affiliation_quote": "Adobe Research",
+      "contribution": "StateFlow 按相机位姿与时间选择历史帧并保留全局时间索引，再用拼接视频预训练和重访数据微调，让模型学习镜头移开期间的状态演化。 ([arxiv.org](https://arxiv.org/html/2612.31529v2))",
+      "why_read": "能学到怎样区分“重访时背景没变”和“重访时事件确实继续推进”。这是旧稿 v2 更新，未逐版核对，不把本文结果视为本次新增。",
+      "limitation": "基准考查指定镜头轨迹下的可见结果是否合理，不能证明模型准确追踪了不可见期间的真实状态。 ([arxiv.org](https://arxiv.org/html/2612.31529v2))",
+      "read_focus": "优先读 §3.2–3.3 和 §4.3，比较按视野重叠检索、重置时间索引、移除拼接预训练三项消融。 ([arxiv.org](https://arxiv.org/html/2612.31529v2))",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 3,
+      "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+      "abstract_url": "https://arxiv.org/abs/2612.31529v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.31529v2",
+      "published": "2026-12-18T19:21:50Z",
+      "updated": "2026-12-22T05:00:23Z",
+      "is_update": true,
+      "priority_companies": [
+        "Adobe"
+      ]
+    },
+    {
+      "id": "2612.36346v1",
+      "topics": [
+        "video-generation",
+        "interactive-streaming",
+        "data-evaluation"
+      ],
+      "organization": "阿里云",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.36346v1",
+      "affiliation_quote": "Alibaba Cloud Computing",
+      "contribution": "Tora-live 在线维护主要物体的运动与接触相位，用生成视频反馈修正状态，再以同一状态约束后续音频和视频的生成。 ([arxiv.org](https://arxiv.org/html/2612.36346v1))",
+      "why_read": "能学到怎样把音画不同步拆成接触定时偏差、漏响和误响，再用这些错误诊断跨块漂移。",
+      "limitation": "主要针对由刚体接触主导的场景。论文把流式分块和生成速度分开报告，不能把流式生成等同于实时生成。 ([arxiv.org](https://arxiv.org/html/2612.36346v1))",
+      "read_focus": "先看 §3.2–3.4 的状态更新与接触优化，再看 ContactBench 同训练设置的流式基线和不同生成时长的比较。 ([arxiv.org](https://arxiv.org/html/2612.36346v1))",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 4,
+      "title": "Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding",
+      "abstract_url": "https://arxiv.org/abs/2612.36346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36346v1",
+      "published": "2026-12-22T06:05:43Z",
+      "updated": "2026-12-22T06:05:43Z",
+      "is_update": false,
+      "priority_companies": [
+        "Alibaba"
+      ]
+    },
+    {
+      "id": "2610.20137v2",
+      "topics": [
+        "video-generation",
+        "interactive-streaming",
+        "efficiency"
+      ],
+      "organization": "阿里巴巴",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2610.20137v2",
+      "affiliation_quote": "Alibaba Group",
+      "contribution": "StreamErase 将双向视频擦除模型逐步蒸馏为因果学生，最终不再显式回灌上一块的生成潜变量，而以滚动 KV 缓存维持跨块连续性。 ([arxiv.org](https://arxiv.org/html/2610.20137v2))",
+      "why_read": "适合学习如何区分双向转因果、减少去噪步数和抑制跨块误差这三个问题。这是旧稿 v2 更新，未逐版核对新增内容。",
+      "limitation": "LongErase 的正文定量对比覆盖 5 秒和 30 秒；固定窗口能持续运行不等于任意时长都能维持画质。 ([arxiv.org](https://arxiv.org/html/2610.20137v2))",
+      "read_focus": "先看分阶段蒸馏和最后一阶段的缓存设计，再读 LongErase 表 2 与 §4.2 消融。 ([arxiv.org](https://arxiv.org/html/2610.20137v2))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 5,
+      "title": "StreamErase: Towards Ultra-Fast Streaming Video Erasing",
+      "abstract_url": "https://arxiv.org/abs/2610.20137v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.20137v2",
+      "published": "2026-10-14T12:55:16Z",
+      "updated": "2026-12-22T07:41:40Z",
+      "is_update": true,
+      "priority_companies": [
+        "Alibaba"
+      ]
+    },
+    {
+      "id": "2612.16112v2",
+      "topics": [
+        "video-generation",
+        "data-evaluation"
+      ],
+      "organization": "字节跳动",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.16112v2",
+      "affiliation_quote": "ByteDance Inc.",
+      "contribution": "BRAVER 将透明通道直接纳入视频生成，统一文本生成、RGB 参考图动画和 RGB 视频前景提取，并分别监督不透明核心、边界与半透明区域。 ([arxiv.org](https://arxiv.org/html/2612.16112v2))",
+      "why_read": "能学到透明素材不能只看白底合成的观感，还要检查换背景后的漏色、光晕和边缘保真。这是旧稿 v2 更新，未逐版确认新增结果。 ([arxiv.org](https://arxiv.org/html/2612.16112v2))",
+      "limitation": "视频前景提取评测由贴纸和特效样例构成，不能直接外推到任意复杂实拍素材。 ([arxiv.org](https://arxiv.org/html/2612.16112v2))",
+      "read_focus": "先看 §3.2 的透明通道损失，再对照 §4.2 的 FADE 消融和多背景合成指标。 ([arxiv.org](https://arxiv.org/html/2612.16112v2))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 6,
+      "title": "BRAVER: Animating RGB References into Reusable RGBA Videos",
+      "abstract_url": "https://arxiv.org/abs/2612.16112v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.16112v2",
+      "published": "2026-12-10T04:46:32Z",
+      "updated": "2026-12-22T11:42:37Z",
+      "is_update": true,
+      "priority_companies": [
+        "ByteDance"
+      ]
+    },
+    {
+      "id": "2612.35213v2",
+      "topics": [
+        "video-generation",
+        "efficiency"
+      ],
+      "organization": "腾讯混元",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.35213v2",
+      "affiliation_quote": "Tencent Hunyuan",
+      "contribution": "UniRL 用统一轨迹结构记录各生成阶段的条件、输出、回放状态及父子关系，使模型适配、奖励归因和分布式训练可以分别复用。 ([arxiv.org](https://arxiv.org/html/2612.35213v2))",
+      "why_read": "适合搭建生成式强化学习管线的读者，尤其值得看如何在多阶段采样和分片时保留奖励分组。这是已有稿件的 v2 更新，未逐版核对新增内容。",
+      "limitation": "音视频部分主要展示一次训练运行中的奖励变化；吞吐对比来自不同原生配置下的图像扩散实验，不能当作视频提速实测。 ([arxiv.org](https://arxiv.org/html/2612.35213v2))",
+      "read_focus": "先看 §3 轨迹与样本关系，再看联合音视频扩散案例及吞吐表中的采样器、评分服务和计时口径。 ([arxiv.org](https://arxiv.org/html/2612.35213v2))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 7,
+      "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "abstract_url": "https://arxiv.org/abs/2612.35213v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.35213v2",
+      "published": "2026-12-21T16:58:19Z",
+      "updated": "2026-12-22T14:39:50Z",
+      "is_update": true,
+      "priority_companies": [
+        "Tencent"
+      ]
+    },
+    {
+      "id": "2612.36783v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "geometry-3d4d",
+        "data-evaluation"
+      ],
+      "organization": "小米机器人",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.36783v1",
+      "affiliation_quote": "Xiaomi Robotics",
+      "contribution": "WRP 用语义、时空特征和 3D 点图预测来训练世界—动作模型，并对比第一视角视频、机器人轨迹及两者联合预训练。 ([arxiv.org](https://arxiv.org/html/2612.36783v1))",
+      "why_read": "最值得看的是预测目标的对照：作者报告 RGB 是较强的单一目标，但组合多种非 RGB 目标在所测任务上更好。这比简单地问要不要做像素重建更有参考价值。 ([arxiv.org](https://arxiv.org/html/2612.36783v1))",
+      "limitation": "数据时长对比依赖所用数据来源、固定视角重投影和下游任务，不能当作第一视角视频与机器人示范的通用换算比例。 ([arxiv.org](https://arxiv.org/html/2612.36783v1))",
+      "read_focus": "先看 §4.2 表 1 的预测目标对照，再看固定视角重投影、数据规模和混合预训练实验。 ([arxiv.org](https://arxiv.org/html/2612.36783v1))",
+      "deep_read": true,
+      "evidence_level": "body",
+      "rank": 8,
+      "title": "World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction",
+      "abstract_url": "https://arxiv.org/abs/2612.36783v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36783v1",
+      "published": "2026-12-22T11:01:59Z",
+      "updated": "2026-12-22T11:01:59Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.36925v1",
+      "topics": [
+        "world-model",
+        "action-planning",
+        "efficiency"
+      ],
+      "organization": "浙江大学",
+      "organization_kind": "academic",
+      "affiliation_verified": true,
+      "affiliation_source": "https://arxiv.org/html/2612.36925v1",
+      "affiliation_quote": "College of Artificial Intelligence, Zhejiang University",
+      "contribution": "CoRe-WAM 让动作蒸馏各分支使用同一个学生生成的视频未来，并把动作匹配梯度传回视频生成器；推理时用上一块动作潜变量初始化并细化当前提案。 ([arxiv.org](https://arxiv.org/html/2612.36925v1))",
+      "why_read": "能学到串行世界—动作模型为什么不能只给视频和动作分支各做一次蒸馏，以及怎样提前暴露部署时的条件偏移。",
+      "limitation": "作者报告的 19.35 倍提速相对原始教师，计的是指定 GPU 上的稳态分块生成，排除了初始化；与其他蒸馏基线的延迟差距小得多。 ([arxiv.org](https://arxiv.org/html/2612.36925v1))",
+      "read_focus": "重点看条件对齐与跨分支梯度，再对照 §4.3 表 4 的原始教师、联合蒸馏和其他快速基线。 ([arxiv.org](https://arxiv.org/html/2612.36925v1))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 9,
+      "title": "CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models",
+      "abstract_url": "https://arxiv.org/abs/2612.36925v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36925v1",
+      "published": "2026-12-22T12:35:15Z",
+      "updated": "2026-12-22T12:35:15Z",
+      "is_update": false,
+      "priority_companies": []
+    },
+    {
+      "id": "2612.36404v1",
+      "topics": [
+        "video-generation",
+        "geometry-3d4d",
+        "data-evaluation"
+      ],
+      "organization": "Netflix",
+      "organization_kind": "company",
+      "affiliation_verified": true,
+      "affiliation_source": "https://eyeline-labs.github.io/Swivel/",
+      "affiliation_quote": "Netflix",
+      "contribution": "Swivel 从实拍视频重建几何、寻找局部刚性锚点并估计六自由度轨迹，再用投影到画面中的旋转立方体控制图生视频和视频编辑。 ([arxiv.org](https://arxiv.org/html/2612.36404v1))",
+      "why_read": "适合学习两件事：如何从没有人工姿态标签的素材构造监督，以及如何在稀疏控制信号里同时表达位置和朝向。",
+      "limitation": "实拍轨迹是自动估计的伪标签；有精确旋转真值的锚点消融在合成片段上完成。 ([arxiv.org](https://arxiv.org/html/2612.36404v1))",
+      "read_focus": "优先看 §3.1 的局部刚性锚点与轨迹筛选，再看 §4.3 的控制表示消融，理解为什么单色立方体会产生方向歧义。 ([arxiv.org](https://arxiv.org/html/2612.36404v1))",
+      "deep_read": false,
+      "evidence_level": "body",
+      "rank": 10,
+      "title": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
+      "abstract_url": "https://arxiv.org/abs/2612.36404v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36404v1",
+      "published": "2026-12-22T06:49:43Z",
+      "updated": "2026-12-22T06:49:43Z",
+      "is_update": false,
+      "priority_companies": []
+    }
+  ]
+}
